@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:39:47+07:00",
+ "updated": "2026-11-30T15:07:17+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -234,12 +234,12 @@
   {
    "airline": "news-chingchok",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "airline": "news-luckydraw",
@@ -249,7 +249,7 @@
   {
    "airline": "news-ruamsanuk",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "airline": "ktc",
@@ -274,7 +274,7 @@
   {
    "airline": "seven",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "airline": "lotuss",
@@ -313,6 +313,34 @@
   }
  ],
  "items": [
+  {
+   "id": "5f970e513a3c",
+   "airline": "news-ruamsanuk",
+   "title": "รถจักรยานยนต์ฮอนด้า ชวนร่วมสนุกกับกิจกรรม ‘Honda Plus Your Way’ แข่งขันพ ...",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d2f659fca4138b48bc9a4fe17170a&url=https%3a%2f%2fwww.motocrossmag.co.th%2fmain%2fhonda-plus-your-way%2f&c=16984476885592808843&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-11-30T05:37:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-11-30T15:07:17+07:00",
+   "last_seen": "2026-11-30T15:07:17+07:00"
+  },
+  {
+   "id": "73d4718c8e7d",
+   "airline": "seven",
+   "title": "ภารกิจพิชิตรางวัล ช้อปครบรับเงินคืน",
+   "description": "24 พ.ย. 69 - 3 ม.ค. 70",
+   "url": "https://www.7eleven.co.th/promotion/allmember/2348-mission",
+   "image": "https://7elevenweb.s3.ap-southeast-1.amazonaws.com/banner/7643c0e15c3c49bb9db6822e8cfd0a11.jpg",
+   "type": "draw",
+   "deadline": "2027-01-03",
+   "source": "auto",
+   "first_seen": "2026-11-30T15:07:17+07:00",
+   "last_seen": "2026-11-30T15:07:17+07:00"
+  },
   {
    "id": "6f07b6d1ed60",
    "airline": "vietjet",
@@ -380,7 +408,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-26T07:17:15+07:00",
-   "last_seen": "2026-11-30T05:39:47+07:00"
+   "last_seen": "2026-11-30T15:07:17+07:00"
   },
   {
    "id": "4d1d00af3fac",
@@ -393,7 +421,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-25T21:15:25+07:00",
-   "last_seen": "2026-11-30T05:39:47+07:00"
+   "last_seen": "2026-11-30T15:07:17+07:00"
   },
   {
    "id": "2d1a08e863a2",
@@ -466,7 +494,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-23T14:28:24+07:00",
-   "last_seen": "2026-11-30T05:39:47+07:00"
+   "last_seen": "2026-11-30T15:07:17+07:00"
   },
   {
    "id": "b30f00a42a36",
@@ -479,7 +507,7 @@
    "deadline": "2027-06-30",
    "source": "auto",
    "first_seen": "2026-11-23T14:28:24+07:00",
-   "last_seen": "2026-11-30T05:39:47+07:00"
+   "last_seen": "2026-11-30T15:07:17+07:00"
   },
   {
    "id": "4e7b709e5360",
@@ -545,14 +573,14 @@
    "id": "3ea7d8a5af5b",
    "airline": "ktc",
    "title": "โปรโมชั่นเคลียร์หนี้เกลี้ยงรอบใหม่ แจกแล้วทั่วไทย ได้ลุ้นตลอดปี มากกว่า 600 รางวัล เคลียร์หนี้ ปี 69 กับ KTC PROUD",
-   "description": "โปรโมชั่น เคลียร์หนี้ 69 ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
+   "description": "โปรโมชั่น ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
    "url": "https://www.ktc.co.th/promotion/apply-credit-card-loan-offers/ktc-proud-cash-card/cleardebt69",
    "image": "https://www.ktc.co.th/upload/pub/media/Promotion/cash-card/2024/AW_NOV24_337_Clear_Debt_68_BANNER_WEBSITE_KTC_3_SMALL_BANNER_379x285_KV.webp",
    "type": "draw",
    "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-11-30T05:39:47+07:00"
+   "last_seen": "2026-11-30T15:07:17+07:00"
   },
   {
    "id": "905fe62c3efe",
@@ -565,7 +593,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-11-30T05:39:47+07:00"
+   "last_seen": "2026-11-30T15:07:17+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -578,7 +606,7 @@
    "deadline": "2026-12-13",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-11-30T05:39:47+07:00"
+   "last_seen": "2026-11-30T15:07:17+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -591,7 +619,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-11-30T05:39:47+07:00"
+   "last_seen": "2026-11-30T15:07:17+07:00"
   },
   {
    "id": "4c9f95ea26e1",
@@ -604,7 +632,7 @@
    "deadline": "2027-10-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-11-30T05:39:47+07:00"
+   "last_seen": "2026-11-30T15:07:17+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -617,7 +645,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-11-30T05:39:47+07:00"
+   "last_seen": "2026-11-30T15:07:17+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -630,7 +658,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-11-30T05:39:47+07:00"
+   "last_seen": "2026-11-30T15:07:17+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -643,7 +671,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-11-30T05:39:47+07:00"
+   "last_seen": "2026-11-30T15:07:17+07:00"
   }
  ]
 }

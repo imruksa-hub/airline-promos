@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:22:12+07:00",
+ "updated": "2026-12-01T22:59:06+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -199,7 +199,7 @@
   {
    "airline": "vietjet",
    "ok": true,
-   "count": 0
+   "count": 3
   },
   {
    "airline": "scoot",
@@ -234,12 +234,12 @@
   {
    "airline": "news-chingchok",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "airline": "news-luckydraw",
@@ -258,8 +258,8 @@
   },
   {
    "airline": "scb",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.scb.co.th/th/personal-banking/promotions.html\nCall log:\nnavigating to \"https://www.scb.co.th/th/personal-banking/promotions.html\", waiting until \""
   },
   {
    "airline": "kbank",
@@ -274,7 +274,7 @@
   {
    "airline": "seven",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "airline": "lotuss",
@@ -313,6 +313,62 @@
   }
  ],
  "items": [
+  {
+   "id": "6f07b6d1ed60",
+   "airline": "vietjet",
+   "title": "Vietjet Air | Bay là thích ngay! | Website chính thức",
+   "description": "Bay cùng Vietjet với hàng ngàn ưu đãi hấp dẫn, giá vé ưu đãi",
+   "url": "https://www.vietjetair.com/vi/mobile",
+   "image": "",
+   "type": "fare",
+   "deadline": null,
+   "source": "auto",
+   "first_seen": "2026-12-01T22:59:06+07:00",
+   "last_seen": "2026-12-01T22:59:06+07:00"
+  },
+  {
+   "id": "bf10537c37c2",
+   "airline": "cathay",
+   "title": "Citygate | Cathay TH",
+   "description": "",
+   "url": "https://flights.cathaypacific.com/th_TH/offers/citygate.html",
+   "image": "https://www.cathaypacific.com/content/dam/cx/designs/responsive/images/Social-Sharing/share-facebook-ENG.originalimage.jpg",
+   "type": "fare",
+   "deadline": "2027-07-31",
+   "source": "auto",
+   "first_seen": "2026-12-01T22:59:06+07:00",
+   "last_seen": "2026-12-01T22:59:06+07:00"
+  },
+  {
+   "id": "14b847384966",
+   "airline": "news-chingchok",
+   "title": "เตือนด่วน! หลอกรับรางวัลชิงโชค วันเดียวโอนเงินสูญกว่า 23 ล้าน",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eefe0a7264eaab0b19125212ba7f7&url=https%3a%2f%2fwww.bangkokbiznews.com%2fnews%2fnews-update%2f1263087&c=2337292754964723968&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-12-01T11:56:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-12-01T22:59:06+07:00",
+   "last_seen": "2026-12-01T22:59:06+07:00"
+  },
+  {
+   "id": "886a35e43c87",
+   "airline": "news-lunrangwan",
+   "title": "\"วิว\" กุลวุฒิ ลุ้นรางวัลนักแบดมินตันชายเดี่ยวยอดเยี่ยมแห่งปี 2026",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eefe0b844479aa30b9effe7557f5e&url=https%3a%2f%2fmainstand.co.th%2fth%2fnews%2f11%2farticle%2f27770&c=5997621012562446415&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-12-01T03:54:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-12-01T22:59:06+07:00",
+   "last_seen": "2026-12-01T22:59:06+07:00"
+  },
   {
    "id": "73d4718c8e7d",
    "airline": "seven",
@@ -382,7 +438,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-26T07:17:15+07:00",
-   "last_seen": "2026-12-01T04:22:12+07:00"
+   "last_seen": "2026-12-01T22:59:06+07:00"
   },
   {
    "id": "4d1d00af3fac",
@@ -554,7 +610,7 @@
    "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-01T04:22:12+07:00"
+   "last_seen": "2026-12-01T22:59:06+07:00"
   },
   {
    "id": "905fe62c3efe",
@@ -567,7 +623,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-01T04:22:12+07:00"
+   "last_seen": "2026-12-01T22:59:06+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -580,7 +636,7 @@
    "deadline": "2026-12-13",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-01T04:22:12+07:00"
+   "last_seen": "2026-12-01T22:59:06+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -593,20 +649,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-01T04:22:12+07:00"
-  },
-  {
-   "id": "4c9f95ea26e1",
-   "airline": "cathay",
-   "title": "Student Fare | Cathay TH",
-   "description": "",
-   "url": "https://flights.cathaypacific.com/th_TH/offers/cathay-for-students.html",
-   "image": "https://www.cathaypacific.com/content/dam/cx/designs/responsive/images/Social-Sharing/share-facebook-ENG.originalimage.jpg",
-   "type": "fare",
-   "deadline": "2027-10-31",
-   "source": "auto",
-   "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-01T04:22:12+07:00"
+   "last_seen": "2026-12-01T22:59:06+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -619,7 +662,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-01T04:22:12+07:00"
+   "last_seen": "2026-12-01T22:59:06+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -632,7 +675,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-01T04:22:12+07:00"
+   "last_seen": "2026-12-01T22:59:06+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -643,6 +686,19 @@
    "image": "https://www.cathaypacific.com/content/dam/cx/designs/responsive/images/Social-Sharing/share-facebook-ENG.originalimage.jpg",
    "type": "fare",
    "deadline": "2027-02-28",
+   "source": "auto",
+   "first_seen": "2026-11-22T12:41:29+07:00",
+   "last_seen": "2026-12-01T22:59:06+07:00"
+  },
+  {
+   "id": "4c9f95ea26e1",
+   "airline": "cathay",
+   "title": "Student Fare | Cathay TH",
+   "description": "",
+   "url": "https://flights.cathaypacific.com/th_TH/offers/cathay-for-students.html",
+   "image": "https://www.cathaypacific.com/content/dam/cx/designs/responsive/images/Social-Sharing/share-facebook-ENG.originalimage.jpg",
+   "type": "fare",
+   "deadline": "2027-10-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
    "last_seen": "2026-12-01T04:22:12+07:00"

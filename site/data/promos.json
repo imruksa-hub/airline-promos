@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:59:06+07:00",
+ "updated": "2026-12-02T20:53:23+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -199,7 +199,7 @@
   {
    "airline": "vietjet",
    "ok": true,
-   "count": 3
+   "count": 0
   },
   {
    "airline": "scoot",
@@ -239,17 +239,17 @@
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "airline": "news-luckydraw",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 41"
   },
   {
    "airline": "news-ruamsanuk",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 41"
   },
   {
    "airline": "ktc",
@@ -258,8 +258,8 @@
   },
   {
    "airline": "scb",
-   "ok": false,
-   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.scb.co.th/th/personal-banking/promotions.html\nCall log:\nnavigating to \"https://www.scb.co.th/th/personal-banking/promotions.html\", waiting until \""
+   "ok": true,
+   "count": 0
   },
   {
    "airline": "kbank",
@@ -314,17 +314,19 @@
  ],
  "items": [
   {
-   "id": "6f07b6d1ed60",
-   "airline": "vietjet",
-   "title": "Vietjet Air | Bay là thích ngay! | Website chính thức",
-   "description": "Bay cùng Vietjet với hàng ngàn ưu đãi hấp dẫn, giá vé ưu đãi",
-   "url": "https://www.vietjetair.com/vi/mobile",
+   "id": "57904ce21883",
+   "airline": "news-lunrangwan",
+   "title": "Pepsi Presents Big Mountain Village ชวนมันส์แล้วทิ้งอย่างรับผิดชอบ ลุ้นรางวัลใหญ่ ...",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1023e011b340b886c717030b7da67f&url=https%3a%2f%2fsiamrath.co.th%2fpress-release%2f339364&c=17843612769373840285&mkt=en-ww",
    "image": "",
-   "type": "fare",
+   "type": "draw",
    "deadline": null,
+   "published": "2026-12-02T02:32:00+07:00",
+   "kind": "feed",
    "source": "auto",
-   "first_seen": "2026-12-01T22:59:06+07:00",
-   "last_seen": "2026-12-01T22:59:06+07:00"
+   "first_seen": "2026-12-02T20:53:23+07:00",
+   "last_seen": "2026-12-02T20:53:23+07:00"
   },
   {
    "id": "bf10537c37c2",
@@ -335,6 +337,19 @@
    "image": "https://www.cathaypacific.com/content/dam/cx/designs/responsive/images/Social-Sharing/share-facebook-ENG.originalimage.jpg",
    "type": "fare",
    "deadline": "2027-07-31",
+   "source": "auto",
+   "first_seen": "2026-12-01T22:59:06+07:00",
+   "last_seen": "2026-12-02T20:53:23+07:00"
+  },
+  {
+   "id": "6f07b6d1ed60",
+   "airline": "vietjet",
+   "title": "Vietjet Air | Bay là thích ngay! | Website chính thức",
+   "description": "Bay cùng Vietjet với hàng ngàn ưu đãi hấp dẫn, giá vé ưu đãi",
+   "url": "https://www.vietjetair.com/vi/mobile",
+   "image": "",
+   "type": "fare",
+   "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-01T22:59:06+07:00",
    "last_seen": "2026-12-01T22:59:06+07:00"
@@ -368,19 +383,6 @@
    "source": "auto",
    "first_seen": "2026-12-01T22:59:06+07:00",
    "last_seen": "2026-12-01T22:59:06+07:00"
-  },
-  {
-   "id": "73d4718c8e7d",
-   "airline": "seven",
-   "title": "ภารกิจพิชิตรางวัล ช้อปครบรับเงินคืน",
-   "description": "24 พ.ย. 69 - 3 ม.ค. 70",
-   "url": "https://www.7eleven.co.th/promotion/allmember/2348-mission",
-   "image": "https://7elevenweb.s3.ap-southeast-1.amazonaws.com/banner/7643c0e15c3c49bb9db6822e8cfd0a11.jpg",
-   "type": "draw",
-   "deadline": "2027-01-03",
-   "source": "auto",
-   "first_seen": "2026-11-30T15:07:17+07:00",
-   "last_seen": "2026-12-01T04:22:12+07:00"
   },
   {
    "id": "5f970e513a3c",
@@ -438,7 +440,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-26T07:17:15+07:00",
-   "last_seen": "2026-12-01T22:59:06+07:00"
+   "last_seen": "2026-12-02T20:53:23+07:00"
   },
   {
    "id": "4d1d00af3fac",
@@ -610,7 +612,7 @@
    "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-01T22:59:06+07:00"
+   "last_seen": "2026-12-02T20:53:23+07:00"
   },
   {
    "id": "905fe62c3efe",
@@ -623,7 +625,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-01T22:59:06+07:00"
+   "last_seen": "2026-12-02T20:53:23+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -636,7 +638,7 @@
    "deadline": "2026-12-13",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-01T22:59:06+07:00"
+   "last_seen": "2026-12-02T20:53:23+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -649,7 +651,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-01T22:59:06+07:00"
+   "last_seen": "2026-12-02T20:53:23+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -662,7 +664,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-01T22:59:06+07:00"
+   "last_seen": "2026-12-02T20:53:23+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -675,7 +677,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-01T22:59:06+07:00"
+   "last_seen": "2026-12-02T20:53:23+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -688,20 +690,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-01T22:59:06+07:00"
-  },
-  {
-   "id": "4c9f95ea26e1",
-   "airline": "cathay",
-   "title": "Student Fare | Cathay TH",
-   "description": "",
-   "url": "https://flights.cathaypacific.com/th_TH/offers/cathay-for-students.html",
-   "image": "https://www.cathaypacific.com/content/dam/cx/designs/responsive/images/Social-Sharing/share-facebook-ENG.originalimage.jpg",
-   "type": "fare",
-   "deadline": "2027-10-31",
-   "source": "auto",
-   "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-01T04:22:12+07:00"
+   "last_seen": "2026-12-02T20:53:23+07:00"
   }
  ]
 }

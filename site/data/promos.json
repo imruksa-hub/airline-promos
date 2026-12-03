@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:53:23+07:00",
+ "updated": "2026-12-04T01:07:05+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -183,8 +183,8 @@
   },
   {
    "airline": "nokair",
-   "ok": false,
-   "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://content.nokair.com/th/Booking/Promotion.aspx\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "count": 0
   },
   {
    "airline": "lionair",
@@ -234,22 +234,22 @@
   {
    "airline": "news-chingchok",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "airline": "news-luckydraw",
-   "ok": false,
-   "error": "not well-formed (invalid token): line 1, column 41"
+   "ok": true,
+   "count": 0
   },
   {
    "airline": "news-ruamsanuk",
-   "ok": false,
-   "error": "not well-formed (invalid token): line 1, column 41"
+   "ok": true,
+   "count": 1
   },
   {
    "airline": "ktc",
@@ -314,6 +314,36 @@
  ],
  "items": [
   {
+   "id": "3ad5ccbee932",
+   "airline": "news-chingchok",
+   "title": "ไทยรัฐกรุ๊ป ผนึกแบรนด์พันธมิตรต่อยอดแคมเปญชิงโชค สร้างยอดขาย ...",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11b07e1f5e4ecdaa9356b50764ff95&url=https%3a%2f%2fwww.thairath.co.th%2fnews%2flocal%2f2976058&c=11683383512724296864&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-12-03T07:51:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-12-04T01:07:05+07:00",
+   "last_seen": "2026-12-04T01:07:05+07:00"
+  },
+  {
+   "id": "98f52078c2e6",
+   "airline": "news-lunrangwan",
+   "title": "ลุ้นรางวัลที่ 1 เพิ่มเงิน! กองสลากฯ เตรียมปรับโครงสร้างเงิน ...",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11b07ea65a4f05b5898fa335cff79f&url=https%3a%2f%2fwww.sanook.com%2fnews%2f9914194%2f&c=6531962367114145731&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-12-03T07:55:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-12-04T01:07:05+07:00",
+   "last_seen": "2026-12-04T01:07:05+07:00"
+  },
+  {
    "id": "57904ce21883",
    "airline": "news-lunrangwan",
    "title": "Pepsi Presents Big Mountain Village ชวนมันส์แล้วทิ้งอย่างรับผิดชอบ ลุ้นรางวัลใหญ่ ...",
@@ -339,20 +369,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-01T22:59:06+07:00",
-   "last_seen": "2026-12-02T20:53:23+07:00"
-  },
-  {
-   "id": "6f07b6d1ed60",
-   "airline": "vietjet",
-   "title": "Vietjet Air | Bay là thích ngay! | Website chính thức",
-   "description": "Bay cùng Vietjet với hàng ngàn ưu đãi hấp dẫn, giá vé ưu đãi",
-   "url": "https://www.vietjetair.com/vi/mobile",
-   "image": "",
-   "type": "fare",
-   "deadline": null,
-   "source": "auto",
-   "first_seen": "2026-12-01T22:59:06+07:00",
-   "last_seen": "2026-12-01T22:59:06+07:00"
+   "last_seen": "2026-12-04T01:07:05+07:00"
   },
   {
    "id": "14b847384966",
@@ -440,20 +457,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-26T07:17:15+07:00",
-   "last_seen": "2026-12-02T20:53:23+07:00"
-  },
-  {
-   "id": "4d1d00af3fac",
-   "airline": "nokair",
-   "title": "กรุงศรีช่วยคุณเปย์เซฟ รับเครดิตเงินคืนสูงสุด 3%*",
-   "description": "พบข้อเสนอตั๋วเครื่องบินราคาพิเศษ บินไปกับนกแอร์ บริการดี มีแต่รอยยิ้ม เครื่องใหม่ ที่นั่งกว้าง",
-   "url": "https://content.nokair.com/th/Booking/Promotion/nokairkrungsri.aspx",
-   "image": "https://content.nokair.com/getattachment/130ab788-2e9d-4365-856d-d13018ee37ac/.aspx",
-   "type": "fare",
-   "deadline": "2027-02-28",
-   "source": "auto",
-   "first_seen": "2026-11-25T21:15:25+07:00",
-   "last_seen": "2026-11-30T15:07:17+07:00"
+   "last_seen": "2026-12-04T01:07:05+07:00"
   },
   {
    "id": "2d1a08e863a2",
@@ -514,32 +518,6 @@
    "source": "auto",
    "first_seen": "2026-11-24T03:08:19+07:00",
    "last_seen": "2026-11-24T03:08:19+07:00"
-  },
-  {
-   "id": "8f0ccdb900a4",
-   "airline": "nokair",
-   "title": "สิทธิพิเศษเฉพาะสมาชิกบัตรเครดิต KTC MASTERCARD",
-   "description": "พบข้อเสนอตั๋วเครื่องบินราคาพิเศษ บินไปกับนกแอร์ บริการดี มีแต่รอยยิ้ม เครื่องใหม่ ที่นั่งกว้าง",
-   "url": "https://content.nokair.com/th/Booking/Promotion/NOKAIRKTC600.aspx",
-   "image": "https://content.nokair.com/getattachment/df0914f2-afbe-4b7c-a720-ab4eebbac2a4/.aspx",
-   "type": "fare",
-   "deadline": "2026-12-31",
-   "source": "auto",
-   "first_seen": "2026-11-23T14:28:24+07:00",
-   "last_seen": "2026-11-30T15:07:17+07:00"
-  },
-  {
-   "id": "b30f00a42a36",
-   "airline": "nokair",
-   "title": "บัตรเครดิต KTC เเลกคะเเนนรับโค้ดส่วนลด 500 บาท",
-   "description": "พบข้อเสนอตั๋วเครื่องบินราคาพิเศษ บินไปกับนกแอร์ บริการดี มีแต่รอยยิ้ม เครื่องใหม่ ที่นั่งกว้าง",
-   "url": "https://content.nokair.com/th/Booking/Promotion/NOKAIRKTC500.aspx",
-   "image": "https://content.nokair.com/getattachment/640eb792-3270-4b39-a2ac-6eb02e1bccbc/.aspx",
-   "type": "fare",
-   "deadline": "2027-06-30",
-   "source": "auto",
-   "first_seen": "2026-11-23T14:28:24+07:00",
-   "last_seen": "2026-11-30T15:07:17+07:00"
   },
   {
    "id": "4e7b709e5360",
@@ -605,14 +583,14 @@
    "id": "3ea7d8a5af5b",
    "airline": "ktc",
    "title": "โปรโมชั่นเคลียร์หนี้เกลี้ยงรอบใหม่ แจกแล้วทั่วไทย ได้ลุ้นตลอดปี มากกว่า 600 รางวัล เคลียร์หนี้ ปี 69 กับ KTC PROUD",
-   "description": "โปรโมชั่น เคลียร์หนี้ 69 ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
+   "description": "โปรโมชั่น 10 ไอเดียงานหาเงิน ด้วย ChatGPT ง่าย ถูกกฎหมาย {{current year en}} วิธี ใช้ ChatGPT หาเงิน ยัง ไง กับ 10 ไอเดียอาชีพออนไลน์ ปี {{current year en}} ที่เริ่มได้ง่าย ถูกกฎหมาย พร้อมคำแนะนำและเทคนิคการใช้งาน ChatGPT ให้ได้เงินจริง ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
    "url": "https://www.ktc.co.th/promotion/apply-credit-card-loan-offers/ktc-proud-cash-card/cleardebt69",
    "image": "https://www.ktc.co.th/upload/pub/media/Promotion/cash-card/2024/AW_NOV24_337_Clear_Debt_68_BANNER_WEBSITE_KTC_3_SMALL_BANNER_379x285_KV.webp",
    "type": "draw",
    "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-02T20:53:23+07:00"
+   "last_seen": "2026-12-04T01:07:05+07:00"
   },
   {
    "id": "905fe62c3efe",
@@ -625,7 +603,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-02T20:53:23+07:00"
+   "last_seen": "2026-12-04T01:07:05+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -638,7 +616,7 @@
    "deadline": "2026-12-13",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-02T20:53:23+07:00"
+   "last_seen": "2026-12-04T01:07:05+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -651,7 +629,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-02T20:53:23+07:00"
+   "last_seen": "2026-12-04T01:07:05+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -664,7 +642,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-02T20:53:23+07:00"
+   "last_seen": "2026-12-04T01:07:05+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -677,7 +655,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-02T20:53:23+07:00"
+   "last_seen": "2026-12-04T01:07:05+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -690,7 +668,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-02T20:53:23+07:00"
+   "last_seen": "2026-12-04T01:07:05+07:00"
   }
  ]
 }

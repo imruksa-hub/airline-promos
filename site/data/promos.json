@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:07:05+07:00",
+ "updated": "2026-12-04T17:15:34+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -234,7 +234,7 @@
   {
    "airline": "news-chingchok",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "airline": "news-lunrangwan",
@@ -258,8 +258,8 @@
   },
   {
    "airline": "scb",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.scb.co.th/th/personal-banking/promotions.html\nCall log:\nnavigating to \"https://www.scb.co.th/th/personal-banking/promotions.html\", waiting until \""
   },
   {
    "airline": "kbank",
@@ -369,7 +369,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-01T22:59:06+07:00",
-   "last_seen": "2026-12-04T01:07:05+07:00"
+   "last_seen": "2026-12-04T17:15:34+07:00"
   },
   {
    "id": "14b847384966",
@@ -457,7 +457,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-26T07:17:15+07:00",
-   "last_seen": "2026-12-04T01:07:05+07:00"
+   "last_seen": "2026-12-04T17:15:34+07:00"
   },
   {
    "id": "2d1a08e863a2",
@@ -583,14 +583,14 @@
    "id": "3ea7d8a5af5b",
    "airline": "ktc",
    "title": "โปรโมชั่นเคลียร์หนี้เกลี้ยงรอบใหม่ แจกแล้วทั่วไทย ได้ลุ้นตลอดปี มากกว่า 600 รางวัล เคลียร์หนี้ ปี 69 กับ KTC PROUD",
-   "description": "โปรโมชั่น 10 ไอเดียงานหาเงิน ด้วย ChatGPT ง่าย ถูกกฎหมาย {{current year en}} วิธี ใช้ ChatGPT หาเงิน ยัง ไง กับ 10 ไอเดียอาชีพออนไลน์ ปี {{current year en}} ที่เริ่มได้ง่าย ถูกกฎหมาย พร้อมคำแนะนำและเทคนิคการใช้งาน ChatGPT ให้ได้เงินจริง ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
+   "description": "โปรโมชั่น เคลียร์หนี้ 69 ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
    "url": "https://www.ktc.co.th/promotion/apply-credit-card-loan-offers/ktc-proud-cash-card/cleardebt69",
    "image": "https://www.ktc.co.th/upload/pub/media/Promotion/cash-card/2024/AW_NOV24_337_Clear_Debt_68_BANNER_WEBSITE_KTC_3_SMALL_BANNER_379x285_KV.webp",
    "type": "draw",
    "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-04T01:07:05+07:00"
+   "last_seen": "2026-12-04T17:15:34+07:00"
   },
   {
    "id": "905fe62c3efe",
@@ -603,7 +603,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-04T01:07:05+07:00"
+   "last_seen": "2026-12-04T17:15:34+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -616,7 +616,7 @@
    "deadline": "2026-12-13",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-04T01:07:05+07:00"
+   "last_seen": "2026-12-04T17:15:34+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -629,7 +629,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-04T01:07:05+07:00"
+   "last_seen": "2026-12-04T17:15:34+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -642,7 +642,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-04T01:07:05+07:00"
+   "last_seen": "2026-12-04T17:15:34+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -655,7 +655,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-04T01:07:05+07:00"
+   "last_seen": "2026-12-04T17:15:34+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -668,7 +668,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-04T01:07:05+07:00"
+   "last_seen": "2026-12-04T17:15:34+07:00"
   }
  ]
 }

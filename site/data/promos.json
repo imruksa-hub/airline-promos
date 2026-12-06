@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:40:19+07:00",
+ "updated": "2026-12-06T20:22:34+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -239,7 +239,7 @@
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "airline": "news-luckydraw",
@@ -258,8 +258,8 @@
   },
   {
    "airline": "scb",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.scb.co.th/th/personal-banking/promotions.html\nCall log:\nnavigating to \"https://www.scb.co.th/th/personal-banking/promotions.html\", waiting until \""
   },
   {
    "airline": "kbank",
@@ -397,7 +397,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-01T22:59:06+07:00",
-   "last_seen": "2026-12-06T08:40:19+07:00"
+   "last_seen": "2026-12-06T20:22:34+07:00"
   },
   {
    "id": "14b847384966",
@@ -485,7 +485,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-26T07:17:15+07:00",
-   "last_seen": "2026-12-06T08:40:19+07:00"
+   "last_seen": "2026-12-06T20:22:34+07:00"
   },
   {
    "id": "2d1a08e863a2",
@@ -548,66 +548,6 @@
    "last_seen": "2026-11-24T03:08:19+07:00"
   },
   {
-   "id": "4e7b709e5360",
-   "airline": "news-lunrangwan",
-   "title": "ลำพูน จัดงานสักการะพระนางจามเทวีและงานฤดูหนาวฯ ลุ้นรางวัล ...",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b028fb164e84a4a8289d6baa30db693&url=https%3a%2f%2fwww.chiangmainews.co.th%2fsocial%2f4220663%2f&c=12251984555000434244&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-11-21T22:59:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-11-22T13:43:13+07:00",
-   "last_seen": "2026-11-22T13:43:13+07:00"
-  },
-  {
-   "id": "3e9a1133ce04",
-   "airline": "news-lunrangwan",
-   "title": "Xiaomi จัดแคมเปญเปลี่ยนไส้กรองเก่าเป็นกระถางต้นไม้ ลุ้นรางวัลรวม ...",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b028fb164e84a4a8289d6baa30db693&url=https%3a%2f%2fwww.iphonemod.net%2fxiaomi-upcycle-air-purifier-filter-campaign-2026.html&c=6544609944491580224&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-11-16T23:00:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-11-22T13:43:13+07:00",
-   "last_seen": "2026-11-22T13:43:13+07:00"
-  },
-  {
-   "id": "f1437d2590e4",
-   "airline": "news-lunrangwan",
-   "title": "PTT Lubricants เปิดตัวแคมเปญใหญ่ “แจกใหญ่ ลุ้นโชคทุกสแกน” ลุ้นรางวัล ...",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b028fb164e84a4a8289d6baa30db693&url=https%3a%2f%2fthaipublica.org%2f2026%2f11%2fptt-lubricants-pr-17112026%2f&c=11305869889013999334&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-11-17T03:36:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-11-22T13:43:13+07:00",
-   "last_seen": "2026-11-22T13:43:13+07:00"
-  },
-  {
-   "id": "6142c8a20018",
-   "airline": "news-ruamsanuk",
-   "title": "แฟนบอล Manchester City เฮ “เชียร์พรีเมียร์ลีกลุ้นโชค” จับรางวัลผู้โชคดี ...",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b028fb13bfe4a938a3e503b31726036&url=https%3a%2f%2fbangkok-today.com%2f%25E0%25B9%2581%25E0%25B8%259F%25E0%25B8%2599%25E0%25B8%259A%25E0%25B8%25AD%25E0%25B8%25A5-manchester-city-%25E0%25B9%2580%25E0%25B8%25AE-%25E0%25B9%2580%25E0%25B8%258A%25E0%25B8%25B5%25E0%25B8%25A2%25E0%25B8%25A3%25E0%25B9%258C%25E0%25B8%259E%25E0%25B8%25A3%25E0%25B8%25B5%25E0%25B9%2580%25E0%25B8%25A1%2f&c=3945857280307003190&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-11-17T01:16:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-11-22T13:43:13+07:00",
-   "last_seen": "2026-11-22T13:43:13+07:00"
-  },
-  {
    "id": "3ea7d8a5af5b",
    "airline": "ktc",
    "title": "โปรโมชั่นเคลียร์หนี้เกลี้ยงรอบใหม่ แจกแล้วทั่วไทย ได้ลุ้นตลอดปี มากกว่า 600 รางวัล เคลียร์หนี้ ปี 69 กับ KTC PROUD",
@@ -618,7 +558,7 @@
    "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-06T08:40:19+07:00"
+   "last_seen": "2026-12-06T20:22:34+07:00"
   },
   {
    "id": "905fe62c3efe",
@@ -631,7 +571,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-06T08:40:19+07:00"
+   "last_seen": "2026-12-06T20:22:34+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -644,7 +584,7 @@
    "deadline": "2026-12-13",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-06T08:40:19+07:00"
+   "last_seen": "2026-12-06T20:22:34+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -657,7 +597,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-06T08:40:19+07:00"
+   "last_seen": "2026-12-06T20:22:34+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -670,7 +610,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-06T08:40:19+07:00"
+   "last_seen": "2026-12-06T20:22:34+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -683,7 +623,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-06T08:40:19+07:00"
+   "last_seen": "2026-12-06T20:22:34+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -696,7 +636,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-06T08:40:19+07:00"
+   "last_seen": "2026-12-06T20:22:34+07:00"
   }
  ]
 }

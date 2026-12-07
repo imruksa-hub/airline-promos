@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:58:41+07:00",
+ "updated": "2026-12-08T04:51:47+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -199,7 +199,7 @@
   {
    "airline": "vietjet",
    "ok": true,
-   "count": 3
+   "count": 0
   },
   {
    "airline": "scoot",
@@ -239,12 +239,12 @@
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "airline": "news-luckydraw",
-   "ok": false,
-   "error": "not well-formed (invalid token): line 1, column 41"
+   "ok": true,
+   "count": 0
   },
   {
    "airline": "news-ruamsanuk",
@@ -258,8 +258,8 @@
   },
   {
    "airline": "scb",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.scb.co.th/th/personal-banking/promotions.html\nCall log:\nnavigating to \"https://www.scb.co.th/th/personal-banking/promotions.html\", waiting until \""
   },
   {
    "airline": "kbank",
@@ -314,19 +314,6 @@
  ],
  "items": [
   {
-   "id": "6f07b6d1ed60",
-   "airline": "vietjet",
-   "title": "Vietjet Air | Bay là thích ngay! | Website chính thức",
-   "description": "Bay cùng Vietjet với hàng ngàn ưu đãi hấp dẫn, giá vé ưu đãi",
-   "url": "https://www.vietjetair.com/vi/mobile",
-   "image": "",
-   "type": "fare",
-   "deadline": null,
-   "source": "auto",
-   "first_seen": "2026-12-07T14:58:41+07:00",
-   "last_seen": "2026-12-07T14:58:41+07:00"
-  },
-  {
    "id": "3ca90a8e35ac",
    "airline": "cathay",
    "title": "Year-end Sale 2026 | Cathay TH",
@@ -335,6 +322,19 @@
    "image": "https://www.cathaypacific.com/content/dam/cx/designs/responsive/images/Social-Sharing/share-facebook-ENG.originalimage.jpg",
    "type": "fare",
    "deadline": "2027-07-31",
+   "source": "auto",
+   "first_seen": "2026-12-07T14:58:41+07:00",
+   "last_seen": "2026-12-08T04:51:47+07:00"
+  },
+  {
+   "id": "6f07b6d1ed60",
+   "airline": "vietjet",
+   "title": "Vietjet Air | Bay là thích ngay! | Website chính thức",
+   "description": "Bay cùng Vietjet với hàng ngàn ưu đãi hấp dẫn, giá vé ưu đãi",
+   "url": "https://www.vietjetair.com/vi/mobile",
+   "image": "",
+   "type": "fare",
+   "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-07T14:58:41+07:00",
    "last_seen": "2026-12-07T14:58:41+07:00"
@@ -498,7 +498,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-26T07:17:15+07:00",
-   "last_seen": "2026-12-07T14:58:41+07:00"
+   "last_seen": "2026-12-08T04:51:47+07:00"
   },
   {
    "id": "2d1a08e863a2",
@@ -531,47 +531,17 @@
    "last_seen": "2026-11-24T11:44:23+07:00"
   },
   {
-   "id": "314ba478b520",
-   "airline": "news-lunrangwan",
-   "title": "มาดามแป้ง เปิดศึกปิงปอง SUPER MASTER ชิงแชมป์อาเซียน ลุ้นรางวัลรวม 1.1 ...",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b049deec2bc4ca79378a7d4d322993e&url=https%3a%2f%2fwww.msn.com%2fth-th%2fsports%2fgeneral%2f%25E0%25B8%25A1%25E0%25B8%25B2%25E0%25B8%2594%25E0%25B8%25B2%25E0%25B8%25A1%25E0%25B9%2581%25E0%25B8%259B%25E0%25B9%2589%25E0%25B8%2587-%25E0%25B9%2580%25E0%25B8%259B%25E0%25B8%25B4%25E0%25B8%2594%25E0%25B8%25A8%25E0%25B8%25B6%25E0%25B8%2581%25E0%25B8%259B%25E0%25B8%25B4%25E0%25B8%2587%25E0%25B8%259B%25E0%25B8%25AD%25E0%25B8%2587-super-master-%25E0%25B8%258A%25E0%25B8%25B4%25E0%25B8%2587%25E0%25B9%2581%25E0%25B8%258A%25E0%25B8%25A1%25E0%25B8%259B%25E0%25B9%258C%25E0%25B8%25AD%25E0%25B8%25B2%25E0%25B9%2580%25E0%25B8%258B%25E0%25B8%25B5%25E0%25B8%25A2%25E0%25B8%2599-%25E0%25B8%25A5%25E0%25B8%25B8%25E0%25B9%2589%25E0%25B8%2599%25E0%25B8%25A3%25E0%25B8%25B2%25E0%25B8%2587%25E0%25B8%25A7%25E0%25B8%25B1%25E0%25B8%25A5%25E0%25B8%25A3%25E0%25B8%25A7%25E0%25B8%25A1-1-1-%25E0%25B8%25A5%25E0%25B9%2589%25E0%25B8%25B2%25E0%25B8%2599%2far-AA2i1iCq&c=2232001708920545061&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-11-23T07:55:21+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-11-24T03:08:19+07:00",
-   "last_seen": "2026-11-24T03:08:19+07:00"
-  },
-  {
-   "id": "fae427237d66",
-   "airline": "news-lunrangwan",
-   "title": "ยกทัพ 4 ศูนย์การค้าในเครือ MBK จัดหนักท้ายปีชวนลุ้นรางวัลใหญ่ ...",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b049deec2bc4ca79378a7d4d322993e&url=https%3a%2f%2fwww.mitihoon.com%2f2026%2f11%2f23%2f698998%2f&c=11693930102360257584&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-11-23T05:30:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-11-24T03:08:19+07:00",
-   "last_seen": "2026-11-24T03:08:19+07:00"
-  },
-  {
    "id": "3ea7d8a5af5b",
    "airline": "ktc",
    "title": "โปรโมชั่นเคลียร์หนี้เกลี้ยงรอบใหม่ แจกแล้วทั่วไทย ได้ลุ้นตลอดปี มากกว่า 600 รางวัล เคลียร์หนี้ ปี 69 กับ KTC PROUD",
-   "description": "โปรโมชั่น ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
+   "description": "โปรโมชั่น เคลียร์หนี้ 69 ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
    "url": "https://www.ktc.co.th/promotion/apply-credit-card-loan-offers/ktc-proud-cash-card/cleardebt69",
    "image": "https://www.ktc.co.th/upload/pub/media/Promotion/cash-card/2024/AW_NOV24_337_Clear_Debt_68_BANNER_WEBSITE_KTC_3_SMALL_BANNER_379x285_KV.webp",
    "type": "draw",
    "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-07T14:58:41+07:00"
+   "last_seen": "2026-12-08T04:51:47+07:00"
   },
   {
    "id": "905fe62c3efe",
@@ -584,7 +554,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-07T14:58:41+07:00"
+   "last_seen": "2026-12-08T04:51:47+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -597,7 +567,7 @@
    "deadline": "2026-12-13",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-07T14:58:41+07:00"
+   "last_seen": "2026-12-08T04:51:47+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -610,7 +580,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-07T14:58:41+07:00"
+   "last_seen": "2026-12-08T04:51:47+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -623,7 +593,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-07T14:58:41+07:00"
+   "last_seen": "2026-12-08T04:51:47+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -636,7 +606,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-07T14:58:41+07:00"
+   "last_seen": "2026-12-08T04:51:47+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -649,7 +619,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-07T14:58:41+07:00"
+   "last_seen": "2026-12-08T04:51:47+07:00"
   }
  ]
 }

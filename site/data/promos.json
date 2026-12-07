@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:46:20+07:00",
+ "updated": "2026-12-07T14:58:41+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -199,7 +199,7 @@
   {
    "airline": "vietjet",
    "ok": true,
-   "count": 0
+   "count": 3
   },
   {
    "airline": "scoot",
@@ -243,8 +243,8 @@
   },
   {
    "airline": "news-luckydraw",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 41"
   },
   {
    "airline": "news-ruamsanuk",
@@ -313,6 +313,32 @@
   }
  ],
  "items": [
+  {
+   "id": "6f07b6d1ed60",
+   "airline": "vietjet",
+   "title": "Vietjet Air | Bay là thích ngay! | Website chính thức",
+   "description": "Bay cùng Vietjet với hàng ngàn ưu đãi hấp dẫn, giá vé ưu đãi",
+   "url": "https://www.vietjetair.com/vi/mobile",
+   "image": "",
+   "type": "fare",
+   "deadline": null,
+   "source": "auto",
+   "first_seen": "2026-12-07T14:58:41+07:00",
+   "last_seen": "2026-12-07T14:58:41+07:00"
+  },
+  {
+   "id": "3ca90a8e35ac",
+   "airline": "cathay",
+   "title": "Year-end Sale 2026 | Cathay TH",
+   "description": "",
+   "url": "https://flights.cathaypacific.com/th_TH/offers/year-end-sale-2026.html",
+   "image": "https://www.cathaypacific.com/content/dam/cx/designs/responsive/images/Social-Sharing/share-facebook-ENG.originalimage.jpg",
+   "type": "fare",
+   "deadline": "2027-07-31",
+   "source": "auto",
+   "first_seen": "2026-12-07T14:58:41+07:00",
+   "last_seen": "2026-12-07T14:58:41+07:00"
+  },
   {
    "id": "87bb18b70af4",
    "airline": "news-lunrangwan",
@@ -472,7 +498,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-26T07:17:15+07:00",
-   "last_seen": "2026-12-07T05:46:20+07:00"
+   "last_seen": "2026-12-07T14:58:41+07:00"
   },
   {
    "id": "2d1a08e863a2",
@@ -538,14 +564,14 @@
    "id": "3ea7d8a5af5b",
    "airline": "ktc",
    "title": "โปรโมชั่นเคลียร์หนี้เกลี้ยงรอบใหม่ แจกแล้วทั่วไทย ได้ลุ้นตลอดปี มากกว่า 600 รางวัล เคลียร์หนี้ ปี 69 กับ KTC PROUD",
-   "description": "โปรโมชั่น เคลียร์หนี้ 69 ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
+   "description": "โปรโมชั่น ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
    "url": "https://www.ktc.co.th/promotion/apply-credit-card-loan-offers/ktc-proud-cash-card/cleardebt69",
    "image": "https://www.ktc.co.th/upload/pub/media/Promotion/cash-card/2024/AW_NOV24_337_Clear_Debt_68_BANNER_WEBSITE_KTC_3_SMALL_BANNER_379x285_KV.webp",
    "type": "draw",
    "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-07T05:46:20+07:00"
+   "last_seen": "2026-12-07T14:58:41+07:00"
   },
   {
    "id": "905fe62c3efe",
@@ -558,7 +584,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-07T05:46:20+07:00"
+   "last_seen": "2026-12-07T14:58:41+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -571,7 +597,7 @@
    "deadline": "2026-12-13",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-07T05:46:20+07:00"
+   "last_seen": "2026-12-07T14:58:41+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -584,7 +610,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-07T05:46:20+07:00"
+   "last_seen": "2026-12-07T14:58:41+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -597,7 +623,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-07T05:46:20+07:00"
+   "last_seen": "2026-12-07T14:58:41+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -610,7 +636,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-07T05:46:20+07:00"
+   "last_seen": "2026-12-07T14:58:41+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -623,7 +649,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-07T05:46:20+07:00"
+   "last_seen": "2026-12-07T14:58:41+07:00"
   }
  ]
 }

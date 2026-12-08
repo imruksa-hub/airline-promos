@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:53:16+07:00",
+ "updated": "2026-12-09T06:30:32+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -233,13 +233,13 @@
   },
   {
    "airline": "news-chingchok",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 41"
   },
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "airline": "news-luckydraw",
@@ -248,8 +248,8 @@
   },
   {
    "airline": "news-ruamsanuk",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 41"
   },
   {
    "airline": "ktc",
@@ -314,6 +314,36 @@
  ],
  "items": [
   {
+   "id": "4331d41f6834",
+   "airline": "news-lunrangwan",
+   "title": "ฮอนด้าชวนพัตต์กอล์ฟรับศึก Honda LPGA Thailand 2027 ลุ้นรางวัลรวม 4 แสน",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1893c7da2740b5b46a574b765d3783&url=https%3a%2f%2fwww.siamsport.co.th%2fother-sports%2fgolf%2f113067%2f&c=15185456057108511084&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-12-08T18:15:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-12-09T06:30:32+07:00",
+   "last_seen": "2026-12-09T06:30:32+07:00"
+  },
+  {
+   "id": "8e1392ecd212",
+   "airline": "news-lunrangwan",
+   "title": "จ.เชียงใหม่ เปิดจำหน่ายสลากกาชาด ประจำปี 2570 ลุ้นรางวัลรวมกว่า 200 ...",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1893c7da2740b5b46a574b765d3783&url=https%3a%2f%2fwww.chiangmainews.co.th%2fnews%2fchiangmai%2f4235565%2f&c=7837204994371160086&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-12-08T07:00:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-12-09T06:30:32+07:00",
+   "last_seen": "2026-12-09T06:30:32+07:00"
+  },
+  {
    "id": "3ca90a8e35ac",
    "airline": "cathay",
    "title": "Year-end Sale 2026 | Cathay TH",
@@ -324,7 +354,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-07T14:58:41+07:00",
-   "last_seen": "2026-12-08T17:53:16+07:00"
+   "last_seen": "2026-12-09T06:30:32+07:00"
   },
   {
    "id": "87bb18b70af4",
@@ -472,22 +502,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-26T07:17:15+07:00",
-   "last_seen": "2026-12-08T17:53:16+07:00"
-  },
-  {
-   "id": "2d1a08e863a2",
-   "airline": "news-lunrangwan",
-   "title": "วัดชั้นซูเปอร์สตาร์! \"มิคเกลสัน\" นำทัพ 3 แข้งภูมิภาค ลุ้นรางวัล ...",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b05e65e137c4c66a59f5028c245c7c6&url=https%3a%2f%2fwww.siamsport.co.th%2ffootball-thailand%2fthai-national%2f112443%2f&c=16139695147353154864&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-11-24T14:19:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-11-25T02:29:39+07:00",
-   "last_seen": "2026-11-25T02:29:39+07:00"
+   "last_seen": "2026-12-09T06:30:32+07:00"
   },
   {
    "id": "3ea7d8a5af5b",
@@ -500,7 +515,7 @@
    "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-08T17:53:16+07:00"
+   "last_seen": "2026-12-09T06:30:32+07:00"
   },
   {
    "id": "905fe62c3efe",
@@ -513,7 +528,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-08T17:53:16+07:00"
+   "last_seen": "2026-12-09T06:30:32+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -526,7 +541,7 @@
    "deadline": "2026-12-13",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-08T17:53:16+07:00"
+   "last_seen": "2026-12-09T06:30:32+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -539,7 +554,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-08T17:53:16+07:00"
+   "last_seen": "2026-12-09T06:30:32+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -552,7 +567,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-08T17:53:16+07:00"
+   "last_seen": "2026-12-09T06:30:32+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -565,7 +580,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-08T17:53:16+07:00"
+   "last_seen": "2026-12-09T06:30:32+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -578,7 +593,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-08T17:53:16+07:00"
+   "last_seen": "2026-12-09T06:30:32+07:00"
   }
  ]
 }

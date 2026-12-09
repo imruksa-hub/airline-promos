@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:30:32+07:00",
+ "updated": "2026-12-09T18:11:40+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -199,7 +199,7 @@
   {
    "airline": "vietjet",
    "ok": true,
-   "count": 0
+   "count": 3
   },
   {
    "airline": "scoot",
@@ -233,8 +233,8 @@
   },
   {
    "airline": "news-chingchok",
-   "ok": false,
-   "error": "not well-formed (invalid token): line 1, column 41"
+   "ok": true,
+   "count": 3
   },
   {
    "airline": "news-lunrangwan",
@@ -248,8 +248,8 @@
   },
   {
    "airline": "news-ruamsanuk",
-   "ok": false,
-   "error": "not well-formed (invalid token): line 1, column 41"
+   "ok": true,
+   "count": 2
   },
   {
    "airline": "ktc",
@@ -314,6 +314,34 @@
  ],
  "items": [
   {
+   "id": "6f07b6d1ed60",
+   "airline": "vietjet",
+   "title": "Vietjet Air | Bay là thích ngay! | Website chính thức",
+   "description": "Bay cùng Vietjet với hàng ngàn ưu đãi hấp dẫn, giá vé ưu đãi",
+   "url": "https://www.vietjetair.com/vi/mobile",
+   "image": "",
+   "type": "fare",
+   "deadline": null,
+   "source": "auto",
+   "first_seen": "2026-12-09T18:11:40+07:00",
+   "last_seen": "2026-12-09T18:11:40+07:00"
+  },
+  {
+   "id": "206b315ca2a0",
+   "airline": "news-chingchok",
+   "title": "มุมภาษี : ภาษีการแจกรางวัลจากการชิงโชค",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19382380ff4740a2a153de6db57914&url=https%3a%2f%2fwww.dailynews.co.th%2farticles%2f4818189%2f&c=4932353739787565398&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-12-08T23:01:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-12-09T18:11:40+07:00",
+   "last_seen": "2026-12-09T18:11:40+07:00"
+  },
+  {
    "id": "4331d41f6834",
    "airline": "news-lunrangwan",
    "title": "ฮอนด้าชวนพัตต์กอล์ฟรับศึก Honda LPGA Thailand 2027 ลุ้นรางวัลรวม 4 แสน",
@@ -354,7 +382,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-07T14:58:41+07:00",
-   "last_seen": "2026-12-09T06:30:32+07:00"
+   "last_seen": "2026-12-09T18:11:40+07:00"
   },
   {
    "id": "87bb18b70af4",
@@ -502,7 +530,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-26T07:17:15+07:00",
-   "last_seen": "2026-12-09T06:30:32+07:00"
+   "last_seen": "2026-12-09T18:11:40+07:00"
   },
   {
    "id": "3ea7d8a5af5b",
@@ -515,7 +543,7 @@
    "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-09T06:30:32+07:00"
+   "last_seen": "2026-12-09T18:11:40+07:00"
   },
   {
    "id": "905fe62c3efe",
@@ -528,7 +556,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-09T06:30:32+07:00"
+   "last_seen": "2026-12-09T18:11:40+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -541,7 +569,7 @@
    "deadline": "2026-12-13",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-09T06:30:32+07:00"
+   "last_seen": "2026-12-09T18:11:40+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -554,7 +582,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-09T06:30:32+07:00"
+   "last_seen": "2026-12-09T18:11:40+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -567,7 +595,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-09T06:30:32+07:00"
+   "last_seen": "2026-12-09T18:11:40+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -580,7 +608,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-09T06:30:32+07:00"
+   "last_seen": "2026-12-09T18:11:40+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -593,7 +621,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-09T06:30:32+07:00"
+   "last_seen": "2026-12-09T18:11:40+07:00"
   }
  ]
 }

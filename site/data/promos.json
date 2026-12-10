@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:58:16+07:00",
+ "updated": "2026-12-11T02:36:40+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -239,7 +239,7 @@
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "airline": "news-luckydraw",
@@ -324,7 +324,7 @@
    "deadline": "2027-01-03",
    "source": "auto",
    "first_seen": "2026-12-10T09:58:16+07:00",
-   "last_seen": "2026-12-10T09:58:16+07:00"
+   "last_seen": "2026-12-11T02:36:40+07:00"
   },
   {
    "id": "0b0d29840381",
@@ -337,20 +337,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-10T09:58:16+07:00",
-   "last_seen": "2026-12-10T09:58:16+07:00"
-  },
-  {
-   "id": "6f07b6d1ed60",
-   "airline": "vietjet",
-   "title": "Vietjet Air | Bay là thích ngay! | Website chính thức",
-   "description": "Bay cùng Vietjet với hàng ngàn ưu đãi hấp dẫn, giá vé ưu đãi",
-   "url": "https://www.vietjetair.com/vi/mobile",
-   "image": "",
-   "type": "fare",
-   "deadline": null,
-   "source": "auto",
-   "first_seen": "2026-12-09T18:11:40+07:00",
-   "last_seen": "2026-12-09T18:11:40+07:00"
+   "last_seen": "2026-12-11T02:36:40+07:00"
   },
   {
    "id": "206b315ca2a0",
@@ -408,7 +395,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-07T14:58:41+07:00",
-   "last_seen": "2026-12-10T09:58:16+07:00"
+   "last_seen": "2026-12-11T02:36:40+07:00"
   },
   {
    "id": "87bb18b70af4",
@@ -546,19 +533,6 @@
    "last_seen": "2026-11-27T07:33:56+07:00"
   },
   {
-   "id": "4712dd07b720",
-   "airline": "lotuss",
-   "title": "รับของรางวัลสุดคิ้วท์ พิเศษ! เฉพาะลูกค้า Lotus's",
-   "description": "สั่งซื้อสินค้าของโลตัส ออนไลน์ Lotus's Online สินค้าอาหารสดคุณภาพ บริการส่งฟรีด่วนใน 1 ชั่วโมง",
-   "url": "https://www.lotuss.com/th/promotion/pepsi-x-sofy-19nov-9dec?utm_track=bt%3AtopBanners%2Cbid%3APepsi-x-Sofy_premium-1404x468.jpg",
-   "image": "https://o2o-static.lotuss.com/Landing-page/weekly-brand-promotion/Y2026/WK47/landing-dear/Pepsi-x-Sofy_premium-1000x522.jpg",
-   "type": "draw",
-   "deadline": null,
-   "source": "auto",
-   "first_seen": "2026-11-26T07:17:15+07:00",
-   "last_seen": "2026-12-09T18:11:40+07:00"
-  },
-  {
    "id": "3ea7d8a5af5b",
    "airline": "ktc",
    "title": "โปรโมชั่นเคลียร์หนี้เกลี้ยงรอบใหม่ แจกแล้วทั่วไทย ได้ลุ้นตลอดปี มากกว่า 600 รางวัล เคลียร์หนี้ ปี 69 กับ KTC PROUD",
@@ -569,7 +543,7 @@
    "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-10T09:58:16+07:00"
+   "last_seen": "2026-12-11T02:36:40+07:00"
   },
   {
    "id": "905fe62c3efe",
@@ -582,7 +556,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-10T09:58:16+07:00"
+   "last_seen": "2026-12-11T02:36:40+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -595,7 +569,7 @@
    "deadline": "2026-12-13",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-10T09:58:16+07:00"
+   "last_seen": "2026-12-11T02:36:40+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -608,7 +582,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-10T09:58:16+07:00"
+   "last_seen": "2026-12-11T02:36:40+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -621,7 +595,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-10T09:58:16+07:00"
+   "last_seen": "2026-12-11T02:36:40+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -634,7 +608,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-10T09:58:16+07:00"
+   "last_seen": "2026-12-11T02:36:40+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -647,7 +621,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-10T09:58:16+07:00"
+   "last_seen": "2026-12-11T02:36:40+07:00"
   }
  ]
 }

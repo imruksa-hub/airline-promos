@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:11:44+07:00",
+ "updated": "2026-12-12T12:49:22+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -239,7 +239,7 @@
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "airline": "news-luckydraw",
@@ -258,8 +258,8 @@
   },
   {
    "airline": "scb",
-   "ok": false,
-   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.scb.co.th/th/personal-banking/promotions.html\nCall log:\nnavigating to \"https://www.scb.co.th/th/personal-banking/promotions.html\", waiting until \""
+   "ok": true,
+   "count": 0
   },
   {
    "airline": "kbank",
@@ -314,6 +314,19 @@
  ],
  "items": [
   {
+   "id": "aa9dd9959710",
+   "airline": "lotuss",
+   "title": "ลุ้นเป็น 20 LUCKY FANS",
+   "description": "สั่งซื้อสินค้าของโลตัส ออนไลน์ Lotus's Online สินค้าอาหารสดคุณภาพ บริการส่งฟรีด่วนใน 1 ชั่วโมง",
+   "url": "https://www.lotuss.com/th/promotion/olay-10dec-6jan?utm_track=bt%3AtopBanners%2Cbid%3Aimage+%2822%29.jpg",
+   "image": "https://o2o-static.lotuss.com/Landing-page/weekly-brand-promotion/Y2026/WK50/landing-bam/AW OL Lotus 10 Dec-6Jan_05Thumbnail 1000x522px.png",
+   "type": "draw",
+   "deadline": null,
+   "source": "auto",
+   "first_seen": "2026-12-12T12:49:22+07:00",
+   "last_seen": "2026-12-12T12:49:22+07:00"
+  },
+  {
    "id": "ae475d813562",
    "airline": "news-lunrangwan",
    "title": "วิว กุลวุฒิ ลุ้นรางวัลนักแบดชายเดี่ยวยอดเยี่ยม BWF 2026 เข้าชิงครั้งที่ 3",
@@ -354,20 +367,7 @@
    "deadline": "2027-01-03",
    "source": "auto",
    "first_seen": "2026-12-10T09:58:16+07:00",
-   "last_seen": "2026-12-11T17:11:44+07:00"
-  },
-  {
-   "id": "0b0d29840381",
-   "airline": "lotuss",
-   "title": "ลุ้นเป็น 20 LUCKY FANS",
-   "description": "สั่งซื้อสินค้าของโลตัส ออนไลน์ Lotus's Online สินค้าอาหารสดคุณภาพ บริการส่งฟรีด่วนใน 1 ชั่วโมง",
-   "url": "https://www.lotuss.com/th/promotion/olay-10dec-6jan?utm_track=bt%3AtopBanners%2Cbid%3AAW+OL+Lotus+10+Dec-6Jan_03App+Commerce+1404x468+px.png",
-   "image": "https://o2o-static.lotuss.com/Landing-page/weekly-brand-promotion/Y2026/WK50/landing-bam/AW OL Lotus 10 Dec-6Jan_05Thumbnail 1000x522px.png",
-   "type": "draw",
-   "deadline": null,
-   "source": "auto",
-   "first_seen": "2026-12-10T09:58:16+07:00",
-   "last_seen": "2026-12-11T02:36:40+07:00"
+   "last_seen": "2026-12-12T12:49:22+07:00"
   },
   {
    "id": "206b315ca2a0",
@@ -425,7 +425,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-07T14:58:41+07:00",
-   "last_seen": "2026-12-11T17:11:44+07:00"
+   "last_seen": "2026-12-12T12:49:22+07:00"
   },
   {
    "id": "87bb18b70af4",
@@ -533,32 +533,17 @@
    "last_seen": "2026-11-30T15:07:17+07:00"
   },
   {
-   "id": "ec3aa0eed8fd",
-   "airline": "news-chingchok",
-   "title": "มุมภาษี : ภาษีรางวัลชิงโชคของธุรกิจค้าอสังหาริมทรัพย์",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a1a65712b434891f3621c87447187&url=https%3a%2f%2fwww.dailynews.co.th%2fnews%2f2013458%2f&c=6604167021369974268&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-11-22T11:26:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-11-28T07:00:47+07:00",
-   "last_seen": "2026-11-28T07:00:47+07:00"
-  },
-  {
    "id": "3ea7d8a5af5b",
    "airline": "ktc",
    "title": "โปรโมชั่นเคลียร์หนี้เกลี้ยงรอบใหม่ แจกแล้วทั่วไทย ได้ลุ้นตลอดปี มากกว่า 600 รางวัล เคลียร์หนี้ ปี 69 กับ KTC PROUD",
-   "description": "โปรโมชั่น เคลียร์หนี้ 69 ลงทะเบียนครั้งเดียว ลุ้นได้ตลอดโครงการจำนวนของรางวัลรวม 600 รางวัล ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
+   "description": "โปรโมชั่น ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
    "url": "https://www.ktc.co.th/promotion/apply-credit-card-loan-offers/ktc-proud-cash-card/cleardebt69",
    "image": "https://www.ktc.co.th/upload/pub/media/Promotion/cash-card/2024/AW_NOV24_337_Clear_Debt_68_BANNER_WEBSITE_KTC_3_SMALL_BANNER_379x285_KV.webp",
    "type": "draw",
    "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-11T17:11:44+07:00"
+   "last_seen": "2026-12-12T12:49:22+07:00"
   },
   {
    "id": "905fe62c3efe",
@@ -571,7 +556,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-11T17:11:44+07:00"
+   "last_seen": "2026-12-12T12:49:22+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -584,7 +569,7 @@
    "deadline": "2026-12-13",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-11T17:11:44+07:00"
+   "last_seen": "2026-12-12T12:49:22+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -597,7 +582,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-11T17:11:44+07:00"
+   "last_seen": "2026-12-12T12:49:22+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -610,7 +595,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-11T17:11:44+07:00"
+   "last_seen": "2026-12-12T12:49:22+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -623,7 +608,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-11T17:11:44+07:00"
+   "last_seen": "2026-12-12T12:49:22+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -636,7 +621,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-11T17:11:44+07:00"
+   "last_seen": "2026-12-12T12:49:22+07:00"
   }
  ]
 }

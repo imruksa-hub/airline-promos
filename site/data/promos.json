@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:18:50+07:00",
+ "updated": "2026-12-14T13:24:37+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -239,7 +239,7 @@
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "airline": "news-luckydraw",
@@ -314,6 +314,36 @@
  ],
  "items": [
   {
+   "id": "765435e3afa0",
+   "airline": "news-lunrangwan",
+   "title": "“JAS-MONOMAX” ชวนเชียร์พรีเมียร์ลีก ลุ้นโชคกับไปรษณียบัตรคอลเลคชั่น ...",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f8c54815f41388ea6ba0f2f30788a&url=https%3a%2f%2fth.headtopics.com%2fnews%2f82207465834577793397-90715731&c=1800826561178157474&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-12-13T20:03:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-12-14T13:24:37+07:00",
+   "last_seen": "2026-12-14T13:24:37+07:00"
+  },
+  {
+   "id": "b62debe0ba8c",
+   "airline": "news-lunrangwan",
+   "title": "JAS-MONOMAX ชวนแฟนบอลเชียร์พรีเมียร์ลีก ลุ้นโชคตลอดซีซั่น กับ ...",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f8c54815f41388ea6ba0f2f30788a&url=https%3a%2f%2fth.headtopics.com%2fnews%2f746583457779787160264-90716449&c=8208987395521262888&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-12-13T20:45:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-12-14T13:24:37+07:00",
+   "last_seen": "2026-12-14T13:24:37+07:00"
+  },
+  {
    "id": "aa9dd9959710",
    "airline": "lotuss",
    "title": "ลุ้นเป็น 20 LUCKY FANS",
@@ -324,7 +354,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-12T12:49:22+07:00",
-   "last_seen": "2026-12-13T20:18:50+07:00"
+   "last_seen": "2026-12-14T13:24:37+07:00"
   },
   {
    "id": "ae475d813562",
@@ -367,7 +397,7 @@
    "deadline": "2027-01-03",
    "source": "auto",
    "first_seen": "2026-12-10T09:58:16+07:00",
-   "last_seen": "2026-12-13T20:18:50+07:00"
+   "last_seen": "2026-12-14T13:24:37+07:00"
   },
   {
    "id": "206b315ca2a0",
@@ -425,7 +455,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-07T14:58:41+07:00",
-   "last_seen": "2026-12-13T20:18:50+07:00"
+   "last_seen": "2026-12-14T13:24:37+07:00"
   },
   {
    "id": "87bb18b70af4",
@@ -543,7 +573,7 @@
    "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-13T20:18:50+07:00"
+   "last_seen": "2026-12-14T13:24:37+07:00"
   },
   {
    "id": "905fe62c3efe",
@@ -556,7 +586,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-13T20:18:50+07:00"
+   "last_seen": "2026-12-14T13:24:37+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -566,10 +596,10 @@
    "url": "https://www.coca-cola.com/th/th/offerings/coke-passion-point",
    "image": "https://www.coca-cola.com/content/dam/onexp/global/icons/coca-cola-default.png",
    "type": "draw",
-   "deadline": "2026-12-13",
+   "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-13T20:18:50+07:00"
+   "last_seen": "2026-12-14T13:24:37+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -582,7 +612,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-13T20:18:50+07:00"
+   "last_seen": "2026-12-14T13:24:37+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -595,7 +625,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-13T20:18:50+07:00"
+   "last_seen": "2026-12-14T13:24:37+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -608,7 +638,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-13T20:18:50+07:00"
+   "last_seen": "2026-12-14T13:24:37+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -621,7 +651,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-13T20:18:50+07:00"
+   "last_seen": "2026-12-14T13:24:37+07:00"
   }
  ]
 }

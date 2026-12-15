@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:24:37+07:00",
+ "updated": "2026-12-15T12:00:18+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -194,7 +194,7 @@
   {
    "airline": "bangkokair",
    "ok": true,
-   "count": 0
+   "count": 2
   },
   {
    "airline": "vietjet",
@@ -239,7 +239,7 @@
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "airline": "news-luckydraw",
@@ -249,7 +249,7 @@
   {
    "airline": "news-ruamsanuk",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "airline": "ktc",
@@ -258,8 +258,8 @@
   },
   {
    "airline": "scb",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.scb.co.th/th/personal-banking/promotions.html\nCall log:\nnavigating to \"https://www.scb.co.th/th/personal-banking/promotions.html\", waiting until \""
   },
   {
    "airline": "kbank",
@@ -314,6 +314,47 @@
  ],
  "items": [
   {
+   "id": "164159c6cd44",
+   "airline": "bangkokair",
+   "title": "Deals & Offers - Bangkok Airways",
+   "description": "Explore special deals and offers from Bangkok Airways, including great-value flight tickets and exclusive promotions to inspire your next journey.",
+   "url": "https://www.bangkokair.com/deal-offers",
+   "image": "https://media.bangkokair.com/uploads/logo/og-image_default.png",
+   "type": "fare",
+   "deadline": null,
+   "source": "auto",
+   "first_seen": "2026-12-15T12:00:18+07:00",
+   "last_seen": "2026-12-15T12:00:18+07:00"
+  },
+  {
+   "id": "479d5d6e08bf",
+   "airline": "bangkokair",
+   "title": "Corporate Sales - Bangkok Airways",
+   "description": "Bangkok Airways’ Corporate Travel Program helps your company save budget and makes it more convenient to book flights through travel agents.",
+   "url": "https://www.bangkokair.com/corporate-sales",
+   "image": "https://media.bangkokair.com/uploads/logo/og-image_default.png",
+   "type": "fare",
+   "deadline": null,
+   "source": "auto",
+   "first_seen": "2026-12-15T12:00:18+07:00",
+   "last_seen": "2026-12-15T12:00:18+07:00"
+  },
+  {
+   "id": "c450f85bc7a8",
+   "airline": "news-lunrangwan",
+   "title": "\"JAS-MONOMAX\" ชวนแฟนบอลเชียร์พรีเมียร์ลีก ลุ้นโชคตลอดซีซั่นกับ ...",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20ca18e04a490298e5beea8ba7f311&url=https%3a%2f%2fwww.siamsport.co.th%2fnews%2fpr%2f113305%2f&c=4944086299443364384&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-12-14T12:58:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-12-15T12:00:18+07:00",
+   "last_seen": "2026-12-15T12:00:18+07:00"
+  },
+  {
    "id": "765435e3afa0",
    "airline": "news-lunrangwan",
    "title": "“JAS-MONOMAX” ชวนเชียร์พรีเมียร์ลีก ลุ้นโชคกับไปรษณียบัตรคอลเลคชั่น ...",
@@ -354,7 +395,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-12T12:49:22+07:00",
-   "last_seen": "2026-12-14T13:24:37+07:00"
+   "last_seen": "2026-12-15T12:00:18+07:00"
   },
   {
    "id": "ae475d813562",
@@ -397,7 +438,7 @@
    "deadline": "2027-01-03",
    "source": "auto",
    "first_seen": "2026-12-10T09:58:16+07:00",
-   "last_seen": "2026-12-14T13:24:37+07:00"
+   "last_seen": "2026-12-15T12:00:18+07:00"
   },
   {
    "id": "206b315ca2a0",
@@ -455,7 +496,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-07T14:58:41+07:00",
-   "last_seen": "2026-12-14T13:24:37+07:00"
+   "last_seen": "2026-12-15T12:00:18+07:00"
   },
   {
    "id": "87bb18b70af4",
@@ -548,32 +589,17 @@
    "last_seen": "2026-12-01T22:59:06+07:00"
   },
   {
-   "id": "5f970e513a3c",
-   "airline": "news-ruamsanuk",
-   "title": "รถจักรยานยนต์ฮอนด้า ชวนร่วมสนุกกับกิจกรรม ‘Honda Plus Your Way’ แข่งขันพ ...",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d2f659fca4138b48bc9a4fe17170a&url=https%3a%2f%2fwww.motocrossmag.co.th%2fmain%2fhonda-plus-your-way%2f&c=16984476885592808843&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-11-30T05:37:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-11-30T15:07:17+07:00",
-   "last_seen": "2026-11-30T15:07:17+07:00"
-  },
-  {
    "id": "3ea7d8a5af5b",
    "airline": "ktc",
    "title": "โปรโมชั่นเคลียร์หนี้เกลี้ยงรอบใหม่ แจกแล้วทั่วไทย ได้ลุ้นตลอดปี มากกว่า 600 รางวัล เคลียร์หนี้ ปี 69 กับ KTC PROUD",
-   "description": "โปรโมชั่น เคลียร์หนี้ 69 ลงทะเบียนครั้งเดียว ลุ้นได้ตลอดโครงการจำนวนของรางวัลรวม 600 รางวัล ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
+   "description": "โปรโมชั่น ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
    "url": "https://www.ktc.co.th/promotion/apply-credit-card-loan-offers/ktc-proud-cash-card/cleardebt69",
    "image": "https://www.ktc.co.th/upload/pub/media/Promotion/cash-card/2024/AW_NOV24_337_Clear_Debt_68_BANNER_WEBSITE_KTC_3_SMALL_BANNER_379x285_KV.webp",
    "type": "draw",
    "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-14T13:24:37+07:00"
+   "last_seen": "2026-12-15T12:00:18+07:00"
   },
   {
    "id": "905fe62c3efe",
@@ -586,7 +612,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-14T13:24:37+07:00"
+   "last_seen": "2026-12-15T12:00:18+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -599,7 +625,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-14T13:24:37+07:00"
+   "last_seen": "2026-12-15T12:00:18+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -612,7 +638,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-14T13:24:37+07:00"
+   "last_seen": "2026-12-15T12:00:18+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -625,7 +651,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-14T13:24:37+07:00"
+   "last_seen": "2026-12-15T12:00:18+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -638,7 +664,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-14T13:24:37+07:00"
+   "last_seen": "2026-12-15T12:00:18+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -651,7 +677,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-14T13:24:37+07:00"
+   "last_seen": "2026-12-15T12:00:18+07:00"
   }
  ]
 }

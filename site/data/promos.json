@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:42:12+07:00",
+ "updated": "2026-12-16T22:21:02+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -199,7 +199,7 @@
   {
    "airline": "vietjet",
    "ok": true,
-   "count": 0
+   "count": 3
   },
   {
    "airline": "scoot",
@@ -234,12 +234,12 @@
   {
    "airline": "news-chingchok",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "airline": "news-luckydraw",
@@ -249,7 +249,7 @@
   {
    "airline": "news-ruamsanuk",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "airline": "ktc",
@@ -314,6 +314,49 @@
  ],
  "items": [
   {
+   "id": "6f07b6d1ed60",
+   "airline": "vietjet",
+   "title": "Vietjet Air | Bay là thích ngay! | Website chính thức",
+   "description": "Bay cùng Vietjet với hàng ngàn ưu đãi hấp dẫn, giá vé ưu đãi",
+   "url": "https://www.vietjetair.com/vi/mobile",
+   "image": "",
+   "type": "fare",
+   "deadline": null,
+   "source": "auto",
+   "first_seen": "2026-12-16T22:21:02+07:00",
+   "last_seen": "2026-12-16T22:21:02+07:00"
+  },
+  {
+   "id": "58d9c4a5cd98",
+   "airline": "news-chingchok",
+   "title": "เปิดกลลวงใหม่! มิจฉาชีพส่งพัสดุลุ้นชิงโชคหลอกสแกน QR Code ตุ๋นเงิน ...",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22ad28454d4857920a51e68eebda4d&url=https%3a%2f%2fwww.dailynews.co.th%2fnews%2f3132776%2f&c=9050019575828781364&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-12-12T23:00:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-12-16T22:21:02+07:00",
+   "last_seen": "2026-12-16T22:21:02+07:00"
+  },
+  {
+   "id": "faba4bcbd0c5",
+   "airline": "news-ruamsanuk",
+   "title": "รถจักรยานยนต์ฮอนด้า ชวนร่วมสนุกกับกิจกรรม ‘Honda Plus Your Way’ แข่งขันพ ...",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22ad28c7e641efac604d47f176968b&url=https%3a%2f%2fwww.banmuang.co.th%2fnews%2fsport%2f500182&c=9606572392139937345&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-12-02T15:04:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-12-16T22:21:02+07:00",
+   "last_seen": "2026-12-16T22:21:02+07:00"
+  },
+  {
    "id": "164159c6cd44",
    "airline": "bangkokair",
    "title": "Deals & Offers - Bangkok Airways",
@@ -324,7 +367,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-16T10:42:12+07:00"
+   "last_seen": "2026-12-16T22:21:02+07:00"
   },
   {
    "id": "479d5d6e08bf",
@@ -337,7 +380,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-16T10:42:12+07:00"
+   "last_seen": "2026-12-16T22:21:02+07:00"
   },
   {
    "id": "c450f85bc7a8",
@@ -395,7 +438,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-12T12:49:22+07:00",
-   "last_seen": "2026-12-16T10:42:12+07:00"
+   "last_seen": "2026-12-16T22:21:02+07:00"
   },
   {
    "id": "ae475d813562",
@@ -438,7 +481,7 @@
    "deadline": "2027-01-03",
    "source": "auto",
    "first_seen": "2026-12-10T09:58:16+07:00",
-   "last_seen": "2026-12-16T10:42:12+07:00"
+   "last_seen": "2026-12-16T22:21:02+07:00"
   },
   {
    "id": "206b315ca2a0",
@@ -496,7 +539,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-07T14:58:41+07:00",
-   "last_seen": "2026-12-16T10:42:12+07:00"
+   "last_seen": "2026-12-16T22:21:02+07:00"
   },
   {
    "id": "87bb18b70af4",
@@ -544,21 +587,6 @@
    "last_seen": "2026-12-04T01:07:05+07:00"
   },
   {
-   "id": "57904ce21883",
-   "airline": "news-lunrangwan",
-   "title": "Pepsi Presents Big Mountain Village ชวนมันส์แล้วทิ้งอย่างรับผิดชอบ ลุ้นรางวัลใหญ่ ...",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1023e011b340b886c717030b7da67f&url=https%3a%2f%2fsiamrath.co.th%2fpress-release%2f339364&c=17843612769373840285&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-12-02T02:32:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-12-02T20:53:23+07:00",
-   "last_seen": "2026-12-02T20:53:23+07:00"
-  },
-  {
    "id": "3ea7d8a5af5b",
    "airline": "ktc",
    "title": "โปรโมชั่นเคลียร์หนี้เกลี้ยงรอบใหม่ แจกแล้วทั่วไทย ได้ลุ้นตลอดปี มากกว่า 600 รางวัล เคลียร์หนี้ ปี 69 กับ KTC PROUD",
@@ -569,7 +597,7 @@
    "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-16T10:42:12+07:00"
+   "last_seen": "2026-12-16T22:21:02+07:00"
   },
   {
    "id": "905fe62c3efe",
@@ -582,7 +610,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-16T10:42:12+07:00"
+   "last_seen": "2026-12-16T22:21:02+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -595,7 +623,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-16T10:42:12+07:00"
+   "last_seen": "2026-12-16T22:21:02+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -608,7 +636,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-16T10:42:12+07:00"
+   "last_seen": "2026-12-16T22:21:02+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -621,7 +649,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-16T10:42:12+07:00"
+   "last_seen": "2026-12-16T22:21:02+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -634,7 +662,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-16T10:42:12+07:00"
+   "last_seen": "2026-12-16T22:21:02+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -647,7 +675,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-16T10:42:12+07:00"
+   "last_seen": "2026-12-16T22:21:02+07:00"
   }
  ]
 }

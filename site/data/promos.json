@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:02:19+07:00",
+ "updated": "2026-12-18T03:32:53+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -239,7 +239,7 @@
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "airline": "news-luckydraw",
@@ -258,8 +258,8 @@
   },
   {
    "airline": "scb",
-   "ok": false,
-   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.scb.co.th/th/personal-banking/promotions.html\nCall log:\nnavigating to \"https://www.scb.co.th/th/personal-banking/promotions.html\", waiting until \""
+   "ok": true,
+   "count": 0
   },
   {
    "airline": "kbank",
@@ -314,19 +314,6 @@
  ],
  "items": [
   {
-   "id": "6f07b6d1ed60",
-   "airline": "vietjet",
-   "title": "Vietjet Air | Bay là thích ngay! | Website chính thức",
-   "description": "Bay cùng Vietjet với hàng ngàn ưu đãi hấp dẫn, giá vé ưu đãi",
-   "url": "https://www.vietjetair.com/vi/mobile",
-   "image": "",
-   "type": "fare",
-   "deadline": null,
-   "source": "auto",
-   "first_seen": "2026-12-16T22:21:02+07:00",
-   "last_seen": "2026-12-16T22:21:02+07:00"
-  },
-  {
    "id": "58d9c4a5cd98",
    "airline": "news-chingchok",
    "title": "เปิดกลลวงใหม่! มิจฉาชีพส่งพัสดุลุ้นชิงโชคหลอกสแกน QR Code ตุ๋นเงิน ...",
@@ -367,7 +354,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-17T22:02:19+07:00"
+   "last_seen": "2026-12-18T03:32:53+07:00"
   },
   {
    "id": "479d5d6e08bf",
@@ -380,7 +367,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-17T22:02:19+07:00"
+   "last_seen": "2026-12-18T03:32:53+07:00"
   },
   {
    "id": "c450f85bc7a8",
@@ -438,7 +425,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-12T12:49:22+07:00",
-   "last_seen": "2026-12-17T22:02:19+07:00"
+   "last_seen": "2026-12-18T03:32:53+07:00"
   },
   {
    "id": "ae475d813562",
@@ -481,7 +468,7 @@
    "deadline": "2027-01-03",
    "source": "auto",
    "first_seen": "2026-12-10T09:58:16+07:00",
-   "last_seen": "2026-12-17T22:02:19+07:00"
+   "last_seen": "2026-12-18T03:32:53+07:00"
   },
   {
    "id": "206b315ca2a0",
@@ -539,7 +526,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-07T14:58:41+07:00",
-   "last_seen": "2026-12-17T22:02:19+07:00"
+   "last_seen": "2026-12-18T03:32:53+07:00"
   },
   {
    "id": "87bb18b70af4",
@@ -557,36 +544,6 @@
    "last_seen": "2026-12-05T14:37:28+07:00"
   },
   {
-   "id": "3ad5ccbee932",
-   "airline": "news-chingchok",
-   "title": "ไทยรัฐกรุ๊ป ผนึกแบรนด์พันธมิตรต่อยอดแคมเปญชิงโชค สร้างยอดขาย ...",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11b07e1f5e4ecdaa9356b50764ff95&url=https%3a%2f%2fwww.thairath.co.th%2fnews%2flocal%2f2976058&c=11683383512724296864&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-12-03T07:51:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-12-04T01:07:05+07:00",
-   "last_seen": "2026-12-04T01:07:05+07:00"
-  },
-  {
-   "id": "98f52078c2e6",
-   "airline": "news-lunrangwan",
-   "title": "ลุ้นรางวัลที่ 1 เพิ่มเงิน! กองสลากฯ เตรียมปรับโครงสร้างเงิน ...",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11b07ea65a4f05b5898fa335cff79f&url=https%3a%2f%2fwww.sanook.com%2fnews%2f9914194%2f&c=6531962367114145731&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-12-03T07:55:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-12-04T01:07:05+07:00",
-   "last_seen": "2026-12-04T01:07:05+07:00"
-  },
-  {
    "id": "e01e58cf0d23",
    "airline": "cocacola",
    "title": "แพสชั่นไหนซ่าไปให้สุดกับ \"โค้ก\"",
@@ -597,7 +554,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-17T22:02:19+07:00"
+   "last_seen": "2026-12-18T03:32:53+07:00"
   },
   {
    "id": "3ea7d8a5af5b",
@@ -613,19 +570,6 @@
    "last_seen": "2026-12-17T06:01:20+07:00"
   },
   {
-   "id": "905fe62c3efe",
-   "airline": "lotuss",
-   "title": "คริสต์มาสนี้ โค้ก ลุ้นโชคใหญ่ส่งท้ายปี",
-   "description": "สั่งซื้อสินค้าของโลตัส ออนไลน์ Lotus's Online สินค้าอาหารสดคุณภาพ บริการส่งฟรีด่วนใน 1 ชั่วโมง",
-   "url": "https://www.lotuss.com/th/promotion/coke-christmas-12nov-6jan27?utm_track=bt%3AtopBanners%2Cbid%3ACoke-Christmas-W46-Hero-0.jpg",
-   "image": "https://o2o-static.lotuss.com/Landing-page/weekly-brand-promotion/Y2026/WK46/landing-aam/Coke-Christmas-W46-Thumbnail.jpg",
-   "type": "draw",
-   "deadline": null,
-   "source": "auto",
-   "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-16T22:21:02+07:00"
-  },
-  {
    "id": "ff8eadf4416f",
    "airline": "airasia",
    "title": "AirAsia MOVE | Discover deals on flights, hotels, rides & more",
@@ -636,7 +580,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-17T22:02:19+07:00"
+   "last_seen": "2026-12-18T03:32:53+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -649,7 +593,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-17T22:02:19+07:00"
+   "last_seen": "2026-12-18T03:32:53+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -662,7 +606,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-17T22:02:19+07:00"
+   "last_seen": "2026-12-18T03:32:53+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -675,7 +619,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-17T22:02:19+07:00"
+   "last_seen": "2026-12-18T03:32:53+07:00"
   }
  ]
 }

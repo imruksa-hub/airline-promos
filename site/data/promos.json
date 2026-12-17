@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:01:20+07:00",
+ "updated": "2026-12-17T12:44:11+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -234,7 +234,7 @@
   {
    "airline": "news-chingchok",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "airline": "news-lunrangwan",
@@ -254,12 +254,12 @@
   {
    "airline": "ktc",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "airline": "scb",
-   "ok": false,
-   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.scb.co.th/th/personal-banking/promotions.html\nCall log:\nnavigating to \"https://www.scb.co.th/th/personal-banking/promotions.html\", waiting until \""
+   "ok": true,
+   "count": 0
   },
   {
    "airline": "kbank",
@@ -367,7 +367,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-17T06:01:20+07:00"
+   "last_seen": "2026-12-17T12:44:11+07:00"
   },
   {
    "id": "479d5d6e08bf",
@@ -380,7 +380,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-17T06:01:20+07:00"
+   "last_seen": "2026-12-17T12:44:11+07:00"
   },
   {
    "id": "c450f85bc7a8",
@@ -438,7 +438,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-12T12:49:22+07:00",
-   "last_seen": "2026-12-17T06:01:20+07:00"
+   "last_seen": "2026-12-17T12:44:11+07:00"
   },
   {
    "id": "ae475d813562",
@@ -481,7 +481,7 @@
    "deadline": "2027-01-03",
    "source": "auto",
    "first_seen": "2026-12-10T09:58:16+07:00",
-   "last_seen": "2026-12-17T06:01:20+07:00"
+   "last_seen": "2026-12-17T12:44:11+07:00"
   },
   {
    "id": "206b315ca2a0",
@@ -539,7 +539,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-07T14:58:41+07:00",
-   "last_seen": "2026-12-17T06:01:20+07:00"
+   "last_seen": "2026-12-17T12:44:11+07:00"
   },
   {
    "id": "87bb18b70af4",
@@ -587,19 +587,6 @@
    "last_seen": "2026-12-04T01:07:05+07:00"
   },
   {
-   "id": "3ea7d8a5af5b",
-   "airline": "ktc",
-   "title": "โปรโมชั่นเคลียร์หนี้เกลี้ยงรอบใหม่ แจกแล้วทั่วไทย ได้ลุ้นตลอดปี มากกว่า 600 รางวัล เคลียร์หนี้ ปี 69 กับ KTC PROUD",
-   "description": "โปรโมชั่น ช้อปสินค้า/บริการออนไลน์ ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
-   "url": "https://www.ktc.co.th/promotion/apply-credit-card-loan-offers/ktc-proud-cash-card/cleardebt69",
-   "image": "https://www.ktc.co.th/upload/pub/media/Promotion/cash-card/2024/AW_NOV24_337_Clear_Debt_68_BANNER_WEBSITE_KTC_3_SMALL_BANNER_379x285_KV.webp",
-   "type": "draw",
-   "deadline": "2027-02-20",
-   "source": "auto",
-   "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-17T06:01:20+07:00"
-  },
-  {
    "id": "e01e58cf0d23",
    "airline": "cocacola",
    "title": "แพสชั่นไหนซ่าไปให้สุดกับ \"โค้ก\"",
@@ -608,6 +595,19 @@
    "image": "https://www.coca-cola.com/content/dam/onexp/global/icons/coca-cola-default.png",
    "type": "draw",
    "deadline": null,
+   "source": "auto",
+   "first_seen": "2026-11-22T13:23:24+07:00",
+   "last_seen": "2026-12-17T12:44:11+07:00"
+  },
+  {
+   "id": "3ea7d8a5af5b",
+   "airline": "ktc",
+   "title": "โปรโมชั่นเคลียร์หนี้เกลี้ยงรอบใหม่ แจกแล้วทั่วไทย ได้ลุ้นตลอดปี มากกว่า 600 รางวัล เคลียร์หนี้ ปี 69 กับ KTC PROUD",
+   "description": "โปรโมชั่น ช้อปสินค้า/บริการออนไลน์ ดูรายละเอียดและเงื่อนไขโปรโมชั่นเพิ่มเติมได้ที่นี่เลย",
+   "url": "https://www.ktc.co.th/promotion/apply-credit-card-loan-offers/ktc-proud-cash-card/cleardebt69",
+   "image": "https://www.ktc.co.th/upload/pub/media/Promotion/cash-card/2024/AW_NOV24_337_Clear_Debt_68_BANNER_WEBSITE_KTC_3_SMALL_BANNER_379x285_KV.webp",
+   "type": "draw",
+   "deadline": "2027-02-20",
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
    "last_seen": "2026-12-17T06:01:20+07:00"
@@ -636,7 +636,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-17T06:01:20+07:00"
+   "last_seen": "2026-12-17T12:44:11+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -649,7 +649,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-17T06:01:20+07:00"
+   "last_seen": "2026-12-17T12:44:11+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -662,7 +662,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-17T06:01:20+07:00"
+   "last_seen": "2026-12-17T12:44:11+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -675,7 +675,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-17T06:01:20+07:00"
+   "last_seen": "2026-12-17T12:44:11+07:00"
   }
  ]
 }

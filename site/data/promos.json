@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:52:33+07:00",
+ "updated": "2026-12-20T21:28:02+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -199,7 +199,7 @@
   {
    "airline": "vietjet",
    "ok": true,
-   "count": 3
+   "count": 0
   },
   {
    "airline": "scoot",
@@ -234,12 +234,12 @@
   {
    "airline": "news-chingchok",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "airline": "news-luckydraw",
@@ -258,8 +258,8 @@
   },
   {
    "airline": "scb",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.scb.co.th/th/personal-banking/promotions.html\nCall log:\nnavigating to \"https://www.scb.co.th/th/personal-banking/promotions.html\", waiting until \""
   },
   {
    "airline": "kbank",
@@ -313,6 +313,21 @@
   }
  ],
  "items": [
+  {
+   "id": "bda012f19720",
+   "airline": "news-lunrangwan",
+   "title": "“JAS-MONOMAX” ชวนแฟนบอลเชียร์พรีเมียร์ลีก ลุ้นโชคตลอดซีซั่นกับ ...",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27e6a4342645dabd452bbaa2df8394&url=https%3a%2f%2fwww.dailynews.co.th%2fnews%2f6437307%2f&c=9938064231884802695&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-12-14T12:24:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-12-20T21:28:02+07:00",
+   "last_seen": "2026-12-20T21:28:02+07:00"
+  },
   {
    "id": "6f07b6d1ed60",
    "airline": "vietjet",
@@ -397,7 +412,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-20T11:52:33+07:00"
+   "last_seen": "2026-12-20T21:28:02+07:00"
   },
   {
    "id": "479d5d6e08bf",
@@ -410,7 +425,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-20T11:52:33+07:00"
+   "last_seen": "2026-12-20T21:28:02+07:00"
   },
   {
    "id": "c450f85bc7a8",
@@ -468,7 +483,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-12T12:49:22+07:00",
-   "last_seen": "2026-12-20T11:52:33+07:00"
+   "last_seen": "2026-12-20T21:28:02+07:00"
   },
   {
    "id": "ae475d813562",
@@ -511,7 +526,7 @@
    "deadline": "2027-01-03",
    "source": "auto",
    "first_seen": "2026-12-10T09:58:16+07:00",
-   "last_seen": "2026-12-20T11:52:33+07:00"
+   "last_seen": "2026-12-20T21:28:02+07:00"
   },
   {
    "id": "206b315ca2a0",
@@ -569,7 +584,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-07T14:58:41+07:00",
-   "last_seen": "2026-12-20T11:52:33+07:00"
+   "last_seen": "2026-12-20T21:28:02+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -582,7 +597,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-20T11:52:33+07:00"
+   "last_seen": "2026-12-20T21:28:02+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -595,7 +610,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-20T11:52:33+07:00"
+   "last_seen": "2026-12-20T21:28:02+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -608,7 +623,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-20T11:52:33+07:00"
+   "last_seen": "2026-12-20T21:28:02+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -621,7 +636,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-20T11:52:33+07:00"
+   "last_seen": "2026-12-20T21:28:02+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -634,7 +649,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-20T11:52:33+07:00"
+   "last_seen": "2026-12-20T21:28:02+07:00"
   }
  ]
 }

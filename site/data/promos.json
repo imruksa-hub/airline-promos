@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:28:44+07:00",
+ "updated": "2026-12-23T02:15:14+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -199,7 +199,7 @@
   {
    "airline": "vietjet",
    "ok": true,
-   "count": 0
+   "count": 3
   },
   {
    "airline": "scoot",
@@ -239,7 +239,7 @@
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "airline": "news-luckydraw",
@@ -249,7 +249,7 @@
   {
    "airline": "news-ruamsanuk",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "airline": "ktc",
@@ -314,6 +314,34 @@
  ],
  "items": [
   {
+   "id": "6f07b6d1ed60",
+   "airline": "vietjet",
+   "title": "Vietjet Air | Bay là thích ngay! | Website chính thức",
+   "description": "Bay cùng Vietjet với hàng ngàn ưu đãi hấp dẫn, giá vé ưu đãi",
+   "url": "https://www.vietjetair.com/vi/mobile",
+   "image": "",
+   "type": "fare",
+   "deadline": null,
+   "source": "auto",
+   "first_seen": "2026-12-23T02:15:14+07:00",
+   "last_seen": "2026-12-23T02:15:14+07:00"
+  },
+  {
+   "id": "48481ae95b70",
+   "airline": "news-chingchok",
+   "title": "นมมะลิ ออกแคมเปญชิงโชค “วันเกิดมะลิ 60 ปี ใครก็มีสิทธิ์ได้เกิด ...",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2acd05257a42078569a81a81d9e1a0&url=https%3a%2f%2fwww.dailynews.co.th%2fnews%2f2419022%2f&c=18236239980715362825&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-12-19T23:00:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-12-23T02:15:14+07:00",
+   "last_seen": "2026-12-23T02:15:14+07:00"
+  },
+  {
    "id": "f4b6b2022b04",
    "airline": "news-lunrangwan",
    "title": "งานกาชาด 2569 ขนของเด็ด 50 เขตบุกสวนลุมฯ พร้อมเกมลุ้นรางวัล จัดยาว ...",
@@ -339,7 +367,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-22T09:06:21+07:00",
-   "last_seen": "2026-12-22T18:28:44+07:00"
+   "last_seen": "2026-12-23T02:15:14+07:00"
   },
   {
    "id": "8875a5a9df1a",
@@ -367,7 +395,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-21T06:28:49+07:00",
-   "last_seen": "2026-12-22T18:28:44+07:00"
+   "last_seen": "2026-12-23T02:15:14+07:00"
   },
   {
    "id": "bda012f19720",
@@ -455,7 +483,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-22T18:28:44+07:00"
+   "last_seen": "2026-12-23T02:15:14+07:00"
   },
   {
    "id": "479d5d6e08bf",
@@ -468,7 +496,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-22T18:28:44+07:00"
+   "last_seen": "2026-12-23T02:15:14+07:00"
   },
   {
    "id": "c450f85bc7a8",
@@ -556,7 +584,7 @@
    "deadline": "2027-01-03",
    "source": "auto",
    "first_seen": "2026-12-10T09:58:16+07:00",
-   "last_seen": "2026-12-22T18:28:44+07:00"
+   "last_seen": "2026-12-23T02:15:14+07:00"
   },
   {
    "id": "206b315ca2a0",
@@ -614,7 +642,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-22T18:28:44+07:00"
+   "last_seen": "2026-12-23T02:15:14+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -627,7 +655,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-22T18:28:44+07:00"
+   "last_seen": "2026-12-23T02:15:14+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -640,7 +668,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-22T18:28:44+07:00"
+   "last_seen": "2026-12-23T02:15:14+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -653,7 +681,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-22T18:28:44+07:00"
+   "last_seen": "2026-12-23T02:15:14+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -666,7 +694,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-22T18:28:44+07:00"
+   "last_seen": "2026-12-23T02:15:14+07:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:52:15+07:00",
+ "updated": "2026-12-22T09:06:21+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -249,7 +249,7 @@
   {
    "airline": "news-ruamsanuk",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "airline": "ktc",
@@ -258,8 +258,8 @@
   },
   {
    "airline": "scb",
-   "ok": false,
-   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.scb.co.th/th/personal-banking/promotions.html\nCall log:\nnavigating to \"https://www.scb.co.th/th/personal-banking/promotions.html\", waiting until \""
+   "ok": true,
+   "count": 0
   },
   {
    "airline": "kbank",
@@ -314,6 +314,19 @@
  ],
  "items": [
   {
+   "id": "677206cd9f0e",
+   "airline": "lotuss",
+   "title": "ลุ้นเป็น 20 LUCKY FANS",
+   "description": "สั่งซื้อสินค้าของโลตัส ออนไลน์ Lotus's Online สินค้าอาหารสดคุณภาพ บริการส่งฟรีด่วนใน 1 ชั่วโมง",
+   "url": "https://www.lotuss.com/th/promotion/olay-10dec-6jan?utm_track=bt%3AtopBanners%2Cbid%3AAW-OL-Lotus-10-Dec-7Jan_03App-Commerce-1404x468-px.jpg",
+   "image": "https://o2o-static.lotuss.com/Landing-page/weekly-brand-promotion/Y2026/WK50/landing-bam/AW OL Lotus 10 Dec-6Jan_05Thumbnail 1000x522px.png",
+   "type": "draw",
+   "deadline": null,
+   "source": "auto",
+   "first_seen": "2026-12-22T09:06:21+07:00",
+   "last_seen": "2026-12-22T09:06:21+07:00"
+  },
+  {
    "id": "8875a5a9df1a",
    "airline": "news-lunrangwan",
    "title": "สายบุญห้ามพลาด! งานกาชาด 2569 เปิดช่องทางทำบุญ ลุ้นรางวัลใหญ่กับ ...",
@@ -339,7 +352,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-21T06:28:49+07:00",
-   "last_seen": "2026-12-22T00:52:15+07:00"
+   "last_seen": "2026-12-22T09:06:21+07:00"
   },
   {
    "id": "bda012f19720",
@@ -355,19 +368,6 @@
    "source": "auto",
    "first_seen": "2026-12-20T21:28:02+07:00",
    "last_seen": "2026-12-20T21:28:02+07:00"
-  },
-  {
-   "id": "6f07b6d1ed60",
-   "airline": "vietjet",
-   "title": "Vietjet Air | Bay là thích ngay! | Website chính thức",
-   "description": "Bay cùng Vietjet với hàng ngàn ưu đãi hấp dẫn, giá vé ưu đãi",
-   "url": "https://www.vietjetair.com/vi/mobile",
-   "image": "",
-   "type": "fare",
-   "deadline": null,
-   "source": "auto",
-   "first_seen": "2026-12-19T12:01:39+07:00",
-   "last_seen": "2026-12-21T03:00:05+07:00"
   },
   {
    "id": "d2ae7ae34385",
@@ -440,7 +440,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-22T00:52:15+07:00"
+   "last_seen": "2026-12-22T09:06:21+07:00"
   },
   {
    "id": "479d5d6e08bf",
@@ -453,7 +453,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-22T00:52:15+07:00"
+   "last_seen": "2026-12-22T09:06:21+07:00"
   },
   {
    "id": "c450f85bc7a8",
@@ -501,19 +501,6 @@
    "last_seen": "2026-12-14T13:24:37+07:00"
   },
   {
-   "id": "aa9dd9959710",
-   "airline": "lotuss",
-   "title": "ลุ้นเป็น 20 LUCKY FANS",
-   "description": "สั่งซื้อสินค้าของโลตัส ออนไลน์ Lotus's Online สินค้าอาหารสดคุณภาพ บริการส่งฟรีด่วนใน 1 ชั่วโมง",
-   "url": "https://www.lotuss.com/th/promotion/olay-10dec-6jan?utm_track=bt%3AtopBanners%2Cbid%3Aimage+%2822%29.jpg",
-   "image": "https://o2o-static.lotuss.com/Landing-page/weekly-brand-promotion/Y2026/WK50/landing-bam/AW OL Lotus 10 Dec-6Jan_05Thumbnail 1000x522px.png",
-   "type": "draw",
-   "deadline": null,
-   "source": "auto",
-   "first_seen": "2026-12-12T12:49:22+07:00",
-   "last_seen": "2026-12-21T06:28:49+07:00"
-  },
-  {
    "id": "ae475d813562",
    "airline": "news-lunrangwan",
    "title": "วิว กุลวุฒิ ลุ้นรางวัลนักแบดชายเดี่ยวยอดเยี่ยม BWF 2026 เข้าชิงครั้งที่ 3",
@@ -554,7 +541,7 @@
    "deadline": "2027-01-03",
    "source": "auto",
    "first_seen": "2026-12-10T09:58:16+07:00",
-   "last_seen": "2026-12-22T00:52:15+07:00"
+   "last_seen": "2026-12-22T09:06:21+07:00"
   },
   {
    "id": "206b315ca2a0",
@@ -602,19 +589,6 @@
    "last_seen": "2026-12-09T06:30:32+07:00"
   },
   {
-   "id": "3ca90a8e35ac",
-   "airline": "cathay",
-   "title": "Year-End Sale 2025 | Cathay Pacific",
-   "description": "",
-   "url": "https://flights.cathaypacific.com/th_TH/offers/year-end-sale-2026.html",
-   "image": "https://www.cathaypacific.com/content/dam/cx/designs/responsive/images/Social-Sharing/share-facebook-ENG.originalimage.jpg",
-   "type": "fare",
-   "deadline": null,
-   "source": "auto",
-   "first_seen": "2026-12-07T14:58:41+07:00",
-   "last_seen": "2026-12-21T03:00:05+07:00"
-  },
-  {
    "id": "e01e58cf0d23",
    "airline": "cocacola",
    "title": "แพสชั่นไหนซ่าไปให้สุดกับ \"โค้ก\"",
@@ -625,7 +599,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-22T00:52:15+07:00"
+   "last_seen": "2026-12-22T09:06:21+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -638,7 +612,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-22T00:52:15+07:00"
+   "last_seen": "2026-12-22T09:06:21+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -651,7 +625,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-22T00:52:15+07:00"
+   "last_seen": "2026-12-22T09:06:21+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -664,7 +638,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-22T00:52:15+07:00"
+   "last_seen": "2026-12-22T09:06:21+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -677,7 +651,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-22T00:52:15+07:00"
+   "last_seen": "2026-12-22T09:06:21+07:00"
   }
  ]
 }

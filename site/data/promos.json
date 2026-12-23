@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:26:37+07:00",
+ "updated": "2026-12-23T18:25:57+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -199,7 +199,7 @@
   {
    "airline": "vietjet",
    "ok": true,
-   "count": 3
+   "count": 0
   },
   {
    "airline": "scoot",
@@ -258,8 +258,8 @@
   },
   {
    "airline": "scb",
-   "ok": false,
-   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.scb.co.th/th/personal-banking/promotions.html\nCall log:\nnavigating to \"https://www.scb.co.th/th/personal-banking/promotions.html\", waiting until \""
+   "ok": true,
+   "count": 0
   },
   {
    "airline": "kbank",
@@ -274,7 +274,7 @@
   {
    "airline": "seven",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "airline": "lotuss",
@@ -313,6 +313,21 @@
   }
  ],
  "items": [
+  {
+   "id": "f7efa38e6877",
+   "airline": "news-lunrangwan",
+   "title": "T Life ต่อสิทธิ์ Insure Week ถึง 31 ธ.ค. ลุ้นรางวัลรวมกว่า 5 แสนบาท",
+   "description": "",
+   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bb08569c14bc69581834c3085ae06&url=https%3a%2f%2fwww.kaohoon.com%2ffinance%2f891345&c=1487679038388384283&mkt=en-ww",
+   "image": "",
+   "type": "draw",
+   "deadline": null,
+   "published": "2026-12-22T23:01:00+07:00",
+   "kind": "feed",
+   "source": "auto",
+   "first_seen": "2026-12-23T18:25:57+07:00",
+   "last_seen": "2026-12-23T18:25:57+07:00"
+  },
   {
    "id": "6f07b6d1ed60",
    "airline": "vietjet",
@@ -367,7 +382,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-22T09:06:21+07:00",
-   "last_seen": "2026-12-23T07:26:37+07:00"
+   "last_seen": "2026-12-23T18:25:57+07:00"
   },
   {
    "id": "8875a5a9df1a",
@@ -395,7 +410,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-21T06:28:49+07:00",
-   "last_seen": "2026-12-23T07:26:37+07:00"
+   "last_seen": "2026-12-23T18:25:57+07:00"
   },
   {
    "id": "bda012f19720",
@@ -483,7 +498,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-23T07:26:37+07:00"
+   "last_seen": "2026-12-23T18:25:57+07:00"
   },
   {
    "id": "479d5d6e08bf",
@@ -496,7 +511,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-23T07:26:37+07:00"
+   "last_seen": "2026-12-23T18:25:57+07:00"
   },
   {
    "id": "c450f85bc7a8",
@@ -587,21 +602,6 @@
    "last_seen": "2026-12-23T07:26:37+07:00"
   },
   {
-   "id": "206b315ca2a0",
-   "airline": "news-chingchok",
-   "title": "มุมภาษี : ภาษีการแจกรางวัลจากการชิงโชค",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19382380ff4740a2a153de6db57914&url=https%3a%2f%2fwww.dailynews.co.th%2farticles%2f4818189%2f&c=4932353739787565398&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-12-08T23:01:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-12-09T18:11:40+07:00",
-   "last_seen": "2026-12-09T18:11:40+07:00"
-  },
-  {
    "id": "e01e58cf0d23",
    "airline": "cocacola",
    "title": "แพสชั่นไหนซ่าไปให้สุดกับ \"โค้ก\"",
@@ -612,7 +612,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-23T07:26:37+07:00"
+   "last_seen": "2026-12-23T18:25:57+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -625,7 +625,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-23T07:26:37+07:00"
+   "last_seen": "2026-12-23T18:25:57+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -638,7 +638,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-23T07:26:37+07:00"
+   "last_seen": "2026-12-23T18:25:57+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -651,7 +651,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-23T07:26:37+07:00"
+   "last_seen": "2026-12-23T18:25:57+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -664,7 +664,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-23T07:26:37+07:00"
+   "last_seen": "2026-12-23T18:25:57+07:00"
   }
  ]
 }

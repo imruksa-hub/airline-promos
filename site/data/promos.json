@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:25:29+07:00",
+ "updated": "2026-12-25T01:41:38+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -199,7 +199,7 @@
   {
    "airline": "vietjet",
    "ok": true,
-   "count": 3
+   "count": 0
   },
   {
    "airline": "scoot",
@@ -234,7 +234,7 @@
   {
    "airline": "news-chingchok",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "airline": "news-lunrangwan",
@@ -248,8 +248,8 @@
   },
   {
    "airline": "news-ruamsanuk",
-   "ok": false,
-   "error": "not well-formed (invalid token): line 1, column 41"
+   "ok": true,
+   "count": 1
   },
   {
    "airline": "ktc",
@@ -258,8 +258,8 @@
   },
   {
    "airline": "scb",
-   "ok": false,
-   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.scb.co.th/th/personal-banking/promotions.html\nCall log:\nnavigating to \"https://www.scb.co.th/th/personal-banking/promotions.html\", waiting until \""
+   "ok": true,
+   "count": 0
   },
   {
    "airline": "kbank",
@@ -372,19 +372,6 @@
    "last_seen": "2026-12-22T18:28:44+07:00"
   },
   {
-   "id": "677206cd9f0e",
-   "airline": "lotuss",
-   "title": "ลุ้นเป็น 20 LUCKY FANS",
-   "description": "สั่งซื้อสินค้าของโลตัส ออนไลน์ Lotus's Online สินค้าอาหารสดคุณภาพ บริการส่งฟรีด่วนใน 1 ชั่วโมง",
-   "url": "https://www.lotuss.com/th/promotion/olay-10dec-6jan?utm_track=bt%3AtopBanners%2Cbid%3AAW-OL-Lotus-10-Dec-7Jan_03App-Commerce-1404x468-px.jpg",
-   "image": "https://o2o-static.lotuss.com/Landing-page/weekly-brand-promotion/Y2026/WK50/landing-bam/AW OL Lotus 10 Dec-6Jan_05Thumbnail 1000x522px.png",
-   "type": "draw",
-   "deadline": null,
-   "source": "auto",
-   "first_seen": "2026-12-22T09:06:21+07:00",
-   "last_seen": "2026-12-23T18:25:57+07:00"
-  },
-  {
    "id": "8875a5a9df1a",
    "airline": "news-lunrangwan",
    "title": "สายบุญห้ามพลาด! งานกาชาด 2569 เปิดช่องทางทำบุญ ลุ้นรางวัลใหญ่กับ ...",
@@ -410,7 +397,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-21T06:28:49+07:00",
-   "last_seen": "2026-12-24T18:25:29+07:00"
+   "last_seen": "2026-12-25T01:41:38+07:00"
   },
   {
    "id": "bda012f19720",
@@ -498,7 +485,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-24T18:25:29+07:00"
+   "last_seen": "2026-12-25T01:41:38+07:00"
   },
   {
    "id": "479d5d6e08bf",
@@ -511,7 +498,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-24T18:25:29+07:00"
+   "last_seen": "2026-12-25T01:41:38+07:00"
   },
   {
    "id": "c450f85bc7a8",
@@ -599,7 +586,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-24T18:25:29+07:00"
+   "last_seen": "2026-12-25T01:41:38+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -612,7 +599,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-24T18:25:29+07:00"
+   "last_seen": "2026-12-25T01:41:38+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -625,7 +612,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-24T18:25:29+07:00"
+   "last_seen": "2026-12-25T01:41:38+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -638,7 +625,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-24T18:25:29+07:00"
+   "last_seen": "2026-12-25T01:41:38+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -651,7 +638,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-24T18:25:29+07:00"
+   "last_seen": "2026-12-25T01:41:38+07:00"
   }
  ]
 }

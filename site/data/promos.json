@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:10:20+07:00",
+ "updated": "2026-12-30T23:33:10+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -234,7 +234,7 @@
   {
    "airline": "news-chingchok",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "airline": "news-lunrangwan",
@@ -279,7 +279,7 @@
   {
    "airline": "lotuss",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "airline": "bigc",
@@ -314,6 +314,19 @@
  ],
  "items": [
   {
+   "id": "677206cd9f0e",
+   "airline": "lotuss",
+   "title": "ลุ้นเป็น 20 LUCKY FANS",
+   "description": "สั่งซื้อสินค้าของโลตัส ออนไลน์ Lotus's Online สินค้าอาหารสดคุณภาพ บริการส่งฟรีด่วนใน 1 ชั่วโมง",
+   "url": "https://www.lotuss.com/th/promotion/olay-10dec-6jan?utm_track=bt%3AtopBanners%2Cbid%3AAW-OL-Lotus-10-Dec-7Jan_03App-Commerce-1404x468-px.jpg",
+   "image": "https://o2o-static.lotuss.com/Landing-page/weekly-brand-promotion/Y2026/WK50/landing-bam/AW OL Lotus 10 Dec-6Jan_05Thumbnail 1000x522px.png",
+   "type": "draw",
+   "deadline": null,
+   "source": "auto",
+   "first_seen": "2026-12-30T23:33:10+07:00",
+   "last_seen": "2026-12-30T23:33:10+07:00"
+  },
+  {
    "id": "6e353a49a76b",
    "airline": "news-lunrangwan",
    "title": "MBK Center ชวน Moby ส่งท้ายปี จัดแคมเปญ SPARKLING HAPPINESS ลุ้นรางวัลกว่า 5.3 ล้านบาท ...",
@@ -339,7 +352,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-26T04:17:42+07:00",
-   "last_seen": "2026-12-30T13:10:20+07:00"
+   "last_seen": "2026-12-30T23:33:10+07:00"
   },
   {
    "id": "f7efa38e6877",
@@ -412,7 +425,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-21T06:28:49+07:00",
-   "last_seen": "2026-12-30T13:10:20+07:00"
+   "last_seen": "2026-12-30T23:33:10+07:00"
   },
   {
    "id": "bda012f19720",
@@ -460,36 +473,6 @@
    "last_seen": "2026-12-18T21:58:28+07:00"
   },
   {
-   "id": "58d9c4a5cd98",
-   "airline": "news-chingchok",
-   "title": "เปิดกลลวงใหม่! มิจฉาชีพส่งพัสดุลุ้นชิงโชคหลอกสแกน QR Code ตุ๋นเงิน ...",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22ad28454d4857920a51e68eebda4d&url=https%3a%2f%2fwww.dailynews.co.th%2fnews%2f3132776%2f&c=9050019575828781364&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-12-12T23:00:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-12-16T22:21:02+07:00",
-   "last_seen": "2026-12-16T22:21:02+07:00"
-  },
-  {
-   "id": "faba4bcbd0c5",
-   "airline": "news-ruamsanuk",
-   "title": "รถจักรยานยนต์ฮอนด้า ชวนร่วมสนุกกับกิจกรรม ‘Honda Plus Your Way’ แข่งขันพ ...",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22ad28c7e641efac604d47f176968b&url=https%3a%2f%2fwww.banmuang.co.th%2fnews%2fsport%2f500182&c=9606572392139937345&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-12-02T15:04:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-12-16T22:21:02+07:00",
-   "last_seen": "2026-12-16T22:21:02+07:00"
-  },
-  {
    "id": "164159c6cd44",
    "airline": "bangkokair",
    "title": "Deals & Offers - Bangkok Airways",
@@ -500,7 +483,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-30T13:10:20+07:00"
+   "last_seen": "2026-12-30T23:33:10+07:00"
   },
   {
    "id": "479d5d6e08bf",
@@ -513,7 +496,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-30T13:10:20+07:00"
+   "last_seen": "2026-12-30T23:33:10+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -526,7 +509,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-30T13:10:20+07:00"
+   "last_seen": "2026-12-30T23:33:10+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -539,7 +522,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-30T13:10:20+07:00"
+   "last_seen": "2026-12-30T23:33:10+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -552,7 +535,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-30T13:10:20+07:00"
+   "last_seen": "2026-12-30T23:33:10+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -565,7 +548,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-30T13:10:20+07:00"
+   "last_seen": "2026-12-30T23:33:10+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -578,7 +561,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-30T13:10:20+07:00"
+   "last_seen": "2026-12-30T23:33:10+07:00"
   }
  ]
 }

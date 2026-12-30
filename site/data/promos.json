@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:12:50+07:00",
+ "updated": "2026-12-30T13:10:20+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -314,19 +314,6 @@
  ],
  "items": [
   {
-   "id": "6f07b6d1ed60",
-   "airline": "vietjet",
-   "title": "Vietjet Air | Bay là thích ngay! | Website chính thức",
-   "description": "Bay cùng Vietjet với hàng ngàn ưu đãi hấp dẫn, giá vé ưu đãi",
-   "url": "https://www.vietjetair.com/vi/mobile",
-   "image": "",
-   "type": "fare",
-   "deadline": null,
-   "source": "auto",
-   "first_seen": "2026-12-29T01:57:39+07:00",
-   "last_seen": "2026-12-29T09:56:31+07:00"
-  },
-  {
    "id": "6e353a49a76b",
    "airline": "news-lunrangwan",
    "title": "MBK Center ชวน Moby ส่งท้ายปี จัดแคมเปญ SPARKLING HAPPINESS ลุ้นรางวัลกว่า 5.3 ล้านบาท ...",
@@ -352,7 +339,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-26T04:17:42+07:00",
-   "last_seen": "2026-12-30T05:12:50+07:00"
+   "last_seen": "2026-12-30T13:10:20+07:00"
   },
   {
    "id": "f7efa38e6877",
@@ -425,7 +412,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-21T06:28:49+07:00",
-   "last_seen": "2026-12-30T05:12:50+07:00"
+   "last_seen": "2026-12-30T13:10:20+07:00"
   },
   {
    "id": "bda012f19720",
@@ -513,7 +500,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-30T05:12:50+07:00"
+   "last_seen": "2026-12-30T13:10:20+07:00"
   },
   {
    "id": "479d5d6e08bf",
@@ -526,7 +513,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2026-12-30T05:12:50+07:00"
+   "last_seen": "2026-12-30T13:10:20+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -539,7 +526,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2026-12-30T05:12:50+07:00"
+   "last_seen": "2026-12-30T13:10:20+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -552,7 +539,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2026-12-30T05:12:50+07:00"
+   "last_seen": "2026-12-30T13:10:20+07:00"
   },
   {
    "id": "9e1d4869a580",
@@ -565,7 +552,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-30T05:12:50+07:00"
+   "last_seen": "2026-12-30T13:10:20+07:00"
   },
   {
    "id": "cd20ac351792",
@@ -578,7 +565,7 @@
    "deadline": "2026-12-31",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-30T05:12:50+07:00"
+   "last_seen": "2026-12-30T13:10:20+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -591,7 +578,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2026-12-30T05:12:50+07:00"
+   "last_seen": "2026-12-30T13:10:20+07:00"
   }
  ]
 }

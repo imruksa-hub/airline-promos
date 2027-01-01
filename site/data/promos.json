@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:22:29+07:00",
+ "updated": "2027-01-01T19:43:16+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -258,8 +258,8 @@
   },
   {
    "airline": "scb",
-   "ok": false,
-   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.scb.co.th/th/personal-banking/promotions.html\nCall log:\nnavigating to \"https://www.scb.co.th/th/personal-banking/promotions.html\", waiting until \""
+   "ok": true,
+   "count": 0
   },
   {
    "airline": "kbank",
@@ -279,7 +279,7 @@
   {
    "airline": "lotuss",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "airline": "bigc",
@@ -314,6 +314,19 @@
  ],
  "items": [
   {
+   "id": "677206cd9f0e",
+   "airline": "lotuss",
+   "title": "ลุ้นเป็น 20 LUCKY FANS",
+   "description": "สั่งซื้อสินค้าของโลตัส ออนไลน์ Lotus's Online สินค้าอาหารสดคุณภาพ บริการส่งฟรีด่วนใน 1 ชั่วโมง",
+   "url": "https://www.lotuss.com/th/promotion/olay-10dec-6jan?utm_track=bt%3AtopBanners%2Cbid%3AAW-OL-Lotus-10-Dec-7Jan_03App-Commerce-1404x468-px.jpg",
+   "image": "https://o2o-static.lotuss.com/Landing-page/weekly-brand-promotion/Y2026/WK50/landing-bam/AW OL Lotus 10 Dec-6Jan_05Thumbnail 1000x522px.png",
+   "type": "draw",
+   "deadline": null,
+   "source": "auto",
+   "first_seen": "2027-01-01T19:43:16+07:00",
+   "last_seen": "2027-01-01T19:43:16+07:00"
+  },
+  {
    "id": "4c9f95ea26e1",
    "airline": "cathay",
    "title": "Student Fare | Cathay TH",
@@ -324,7 +337,7 @@
    "deadline": "2027-12-31",
    "source": "auto",
    "first_seen": "2027-01-01T08:22:29+07:00",
-   "last_seen": "2027-01-01T08:22:29+07:00"
+   "last_seen": "2027-01-01T19:43:16+07:00"
   },
   {
    "id": "c7c45683f7cd",
@@ -337,7 +350,7 @@
    "deadline": "2027-12-31",
    "source": "auto",
    "first_seen": "2027-01-01T08:22:29+07:00",
-   "last_seen": "2027-01-01T08:22:29+07:00"
+   "last_seen": "2027-01-01T19:43:16+07:00"
   },
   {
    "id": "6e353a49a76b",
@@ -365,7 +378,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-26T04:17:42+07:00",
-   "last_seen": "2027-01-01T08:22:29+07:00"
+   "last_seen": "2027-01-01T19:43:16+07:00"
   },
   {
    "id": "f7efa38e6877",
@@ -438,7 +451,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-21T06:28:49+07:00",
-   "last_seen": "2027-01-01T08:22:29+07:00"
+   "last_seen": "2027-01-01T19:43:16+07:00"
   },
   {
    "id": "bda012f19720",
@@ -496,7 +509,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2027-01-01T08:22:29+07:00"
+   "last_seen": "2027-01-01T19:43:16+07:00"
   },
   {
    "id": "479d5d6e08bf",
@@ -509,7 +522,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2027-01-01T08:22:29+07:00"
+   "last_seen": "2027-01-01T19:43:16+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -522,7 +535,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2027-01-01T08:22:29+07:00"
+   "last_seen": "2027-01-01T19:43:16+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -535,7 +548,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2027-01-01T08:22:29+07:00"
+   "last_seen": "2027-01-01T19:43:16+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -548,7 +561,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2027-01-01T08:22:29+07:00"
+   "last_seen": "2027-01-01T19:43:16+07:00"
   }
  ]
 }

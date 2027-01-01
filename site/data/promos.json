@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:43:16+07:00",
+ "updated": "2027-01-02T05:13:52+07:00",
  "airlines": {
   "thai": {
    "name": "Thai Airways",
@@ -239,7 +239,7 @@
   {
    "airline": "news-lunrangwan",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "airline": "news-luckydraw",
@@ -258,8 +258,8 @@
   },
   {
    "airline": "scb",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.scb.co.th/th/personal-banking/promotions.html\nCall log:\nnavigating to \"https://www.scb.co.th/th/personal-banking/promotions.html\", waiting until \""
   },
   {
    "airline": "kbank",
@@ -279,7 +279,7 @@
   {
    "airline": "lotuss",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "airline": "bigc",
@@ -337,7 +337,7 @@
    "deadline": "2027-12-31",
    "source": "auto",
    "first_seen": "2027-01-01T08:22:29+07:00",
-   "last_seen": "2027-01-01T19:43:16+07:00"
+   "last_seen": "2027-01-02T05:13:52+07:00"
   },
   {
    "id": "c7c45683f7cd",
@@ -350,7 +350,7 @@
    "deadline": "2027-12-31",
    "source": "auto",
    "first_seen": "2027-01-01T08:22:29+07:00",
-   "last_seen": "2027-01-01T19:43:16+07:00"
+   "last_seen": "2027-01-02T05:13:52+07:00"
   },
   {
    "id": "6e353a49a76b",
@@ -378,7 +378,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-26T04:17:42+07:00",
-   "last_seen": "2027-01-01T19:43:16+07:00"
+   "last_seen": "2027-01-02T05:13:52+07:00"
   },
   {
    "id": "f7efa38e6877",
@@ -451,7 +451,7 @@
    "deadline": "2027-07-31",
    "source": "auto",
    "first_seen": "2026-12-21T06:28:49+07:00",
-   "last_seen": "2027-01-01T19:43:16+07:00"
+   "last_seen": "2027-01-02T05:13:52+07:00"
   },
   {
    "id": "bda012f19720",
@@ -469,36 +469,6 @@
    "last_seen": "2026-12-20T21:28:02+07:00"
   },
   {
-   "id": "d2ae7ae34385",
-   "airline": "news-lunrangwan",
-   "title": "อีกหนึ่งช่องทางทำบุญ ลุ้นโชคใหญ่กับสภากาชาดไทย ในงานกาชาด ...",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b259883c60747eb974b4046e9f0b30f&url=https%3a%2f%2fwww.naewna.com%2fn%2fwomen%2f275607%2f&c=11929030745773268822&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-12-18T15:02:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-12-19T03:30:02+07:00",
-   "last_seen": "2026-12-19T03:30:02+07:00"
-  },
-  {
-   "id": "c593030583f1",
-   "airline": "news-lunrangwan",
-   "title": "ไมเคิล โอลิเวอร์ มีชื่อติดโผลุ้นรางวัล ผู้ตัดสินยอดเยี่ยม ...",
-   "description": "",
-   "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b254ad2a0b64ea0a108f16fabac317b&url=https%3a%2f%2fwww.khaosod.co.th%2fsports%2fnews_10506777&c=6107768642602400767&mkt=en-ww",
-   "image": "",
-   "type": "draw",
-   "deadline": null,
-   "published": "2026-12-18T11:18:00+07:00",
-   "kind": "feed",
-   "source": "auto",
-   "first_seen": "2026-12-18T21:58:28+07:00",
-   "last_seen": "2026-12-18T21:58:28+07:00"
-  },
-  {
    "id": "164159c6cd44",
    "airline": "bangkokair",
    "title": "Deals & Offers - Bangkok Airways",
@@ -509,7 +479,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2027-01-01T19:43:16+07:00"
+   "last_seen": "2027-01-02T05:13:52+07:00"
   },
   {
    "id": "479d5d6e08bf",
@@ -522,7 +492,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-12-15T12:00:18+07:00",
-   "last_seen": "2027-01-01T19:43:16+07:00"
+   "last_seen": "2027-01-02T05:13:52+07:00"
   },
   {
    "id": "e01e58cf0d23",
@@ -535,7 +505,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T13:23:24+07:00",
-   "last_seen": "2027-01-01T19:43:16+07:00"
+   "last_seen": "2027-01-02T05:13:52+07:00"
   },
   {
    "id": "ff8eadf4416f",
@@ -548,7 +518,7 @@
    "deadline": null,
    "source": "auto",
    "first_seen": "2026-11-22T12:51:17+07:00",
-   "last_seen": "2027-01-01T19:43:16+07:00"
+   "last_seen": "2027-01-02T05:13:52+07:00"
   },
   {
    "id": "18b0bfee8a64",
@@ -561,7 +531,7 @@
    "deadline": "2027-02-28",
    "source": "auto",
    "first_seen": "2026-11-22T12:41:29+07:00",
-   "last_seen": "2027-01-01T19:43:16+07:00"
+   "last_seen": "2027-01-02T05:13:52+07:00"
   }
  ]
 }
